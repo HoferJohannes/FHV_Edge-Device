@@ -172,6 +172,7 @@
         {
           "td_allow_use_two_tracks": true,
           "td_curve_segcount": 0,
+          "td_enabled": false,
           "td_height_ratio": 1.0,
           "td_length_ratio": 0.5,
           "td_maxheight": 2.0,
@@ -183,6 +184,7 @@
         {
           "td_allow_use_two_tracks": true,
           "td_curve_segcount": 0,
+          "td_enabled": false,
           "td_height_ratio": 1.0,
           "td_length_ratio": 0.5,
           "td_maxheight": 2.0,
@@ -194,6 +196,7 @@
         {
           "td_allow_use_two_tracks": true,
           "td_curve_segcount": 0,
+          "td_enabled": false,
           "td_height_ratio": 1.0,
           "td_length_ratio": 0.5,
           "td_maxheight": 2.0,
@@ -240,7 +243,7 @@
       "internal_id": "",
       "mfg": "",
       "mpn": "",
-      "sch_revision": ""
+      "sch_revision": "01"
     },
     "layer_pairs": [],
     "layer_presets": [],
@@ -262,156 +265,12 @@
   "erc": {
     "erc_exclusions": [
       [
-        "multiple_net_names|774700|1079500|27245d2d-bd42-4f3d-8237-a08c4bad2cc8|8b63d593-01bb-4c87-8308-d2aa14754520|/efec7ceb-b2c0-4f41-8d87-95c015c24e8d/ef73964b-a136-493c-8a72-99d900aee7a2|/efec7ceb-b2c0-4f41-8d87-95c015c24e8d/ef73964b-a136-493c-8a72-99d900aee7a2|/efec7ceb-b2c0-4f41-8d87-95c015c24e8d/ef73964b-a136-493c-8a72-99d900aee7a2",
-        "is fine, Sense-(1) is only for better visualization of the signal path"
+        "pin_to_pin|2489200|774700|acb3908a-4e5f-48d4-b8f9-40085d8078c2|f927baba-7a79-4d96-a4a8-6696b7c8194c|/efec7ceb-b2c0-4f41-8d87-95c015c24e8d/2c26d084-a29e-4f5b-a610-16d40307a106|/efec7ceb-b2c0-4f41-8d87-95c015c24e8d/2c26d084-a29e-4f5b-a610-16d40307a106|/efec7ceb-b2c0-4f41-8d87-95c015c24e8d/2c26d084-a29e-4f5b-a610-16d40307a106",
+        "pulled to gnd according to datasheet"
       ],
       [
-        "pin_to_pin|1168400|1371600|11d52f9d-2618-47d8-ba54-020129d6c71c|086a79d2-45fe-4b9c-a6ee-6e042f178f7e|/efec7ceb-b2c0-4f41-8d87-95c015c24e8d/79ad7164-b24f-45a9-ab23-a2080944c7b2|/efec7ceb-b2c0-4f41-8d87-95c015c24e8d/79ad7164-b24f-45a9-ab23-a2080944c7b2|/efec7ceb-b2c0-4f41-8d87-95c015c24e8d/2c26d084-a29e-4f5b-a610-16d40307a106",
-        "datasheet page 8, to be conencted to VS- for low bandwith mode"
-      ],
-      [
-        "pin_to_pin|1168400|1371600|11d52f9d-2618-47d8-ba54-020129d6c71c|086a79d2-45fe-4b9c-a6ee-6e042f178f7e|/efec7ceb-b2c0-4f41-8d87-95c015c24e8d/ef73964b-a136-493c-8a72-99d900aee7a2|/efec7ceb-b2c0-4f41-8d87-95c015c24e8d/ef73964b-a136-493c-8a72-99d900aee7a2|/efec7ceb-b2c0-4f41-8d87-95c015c24e8d/2c26d084-a29e-4f5b-a610-16d40307a106",
-        "Datasheet page 8, to be connected to VS- for low bandwith mode"
-      ],
-      [
-        "pin_to_pin|1168400|1524000|bfdb5d31-71d2-4982-8364-15f3764d437b|086a79d2-45fe-4b9c-a6ee-6e042f178f7e|/efec7ceb-b2c0-4f41-8d87-95c015c24e8d/79ad7164-b24f-45a9-ab23-a2080944c7b2|/efec7ceb-b2c0-4f41-8d87-95c015c24e8d/79ad7164-b24f-45a9-ab23-a2080944c7b2|/efec7ceb-b2c0-4f41-8d87-95c015c24e8d/2c26d084-a29e-4f5b-a610-16d40307a106",
-        "datasheet page 8, to be conencted to VS- for low bandwith mode"
-      ],
-      [
-        "pin_to_pin|1168400|1524000|bfdb5d31-71d2-4982-8364-15f3764d437b|086a79d2-45fe-4b9c-a6ee-6e042f178f7e|/efec7ceb-b2c0-4f41-8d87-95c015c24e8d/ef73964b-a136-493c-8a72-99d900aee7a2|/efec7ceb-b2c0-4f41-8d87-95c015c24e8d/ef73964b-a136-493c-8a72-99d900aee7a2|/efec7ceb-b2c0-4f41-8d87-95c015c24e8d/2c26d084-a29e-4f5b-a610-16d40307a106",
-        "Datasheet page 8, to be connected to VS- for low bandwith mode"
-      ],
-      [
-        "pin_to_pin|1168400|546100|5c7a988f-f603-4cd3-bb87-c262e2420db6|086a79d2-45fe-4b9c-a6ee-6e042f178f7e|/efec7ceb-b2c0-4f41-8d87-95c015c24e8d/79ad7164-b24f-45a9-ab23-a2080944c7b2|/efec7ceb-b2c0-4f41-8d87-95c015c24e8d/79ad7164-b24f-45a9-ab23-a2080944c7b2|/efec7ceb-b2c0-4f41-8d87-95c015c24e8d/2c26d084-a29e-4f5b-a610-16d40307a106",
-        "datasheet page 8, to be conencted to VS- for low bandwith mode"
-      ],
-      [
-        "pin_to_pin|1168400|546100|5c7a988f-f603-4cd3-bb87-c262e2420db6|086a79d2-45fe-4b9c-a6ee-6e042f178f7e|/efec7ceb-b2c0-4f41-8d87-95c015c24e8d/ef73964b-a136-493c-8a72-99d900aee7a2|/efec7ceb-b2c0-4f41-8d87-95c015c24e8d/ef73964b-a136-493c-8a72-99d900aee7a2|/efec7ceb-b2c0-4f41-8d87-95c015c24e8d/2c26d084-a29e-4f5b-a610-16d40307a106",
-        "Datasheet page 8, to be connected to VS- for low bandwith mode"
-      ],
-      [
-        "pin_to_pin|1168400|698500|9b2dd641-e286-4085-a358-4cd132081458|086a79d2-45fe-4b9c-a6ee-6e042f178f7e|/efec7ceb-b2c0-4f41-8d87-95c015c24e8d/79ad7164-b24f-45a9-ab23-a2080944c7b2|/efec7ceb-b2c0-4f41-8d87-95c015c24e8d/79ad7164-b24f-45a9-ab23-a2080944c7b2|/efec7ceb-b2c0-4f41-8d87-95c015c24e8d/2c26d084-a29e-4f5b-a610-16d40307a106",
-        "datasheet page 8, to be conencted to VS- for low bandwith mode"
-      ],
-      [
-        "pin_to_pin|1168400|698500|9b2dd641-e286-4085-a358-4cd132081458|086a79d2-45fe-4b9c-a6ee-6e042f178f7e|/efec7ceb-b2c0-4f41-8d87-95c015c24e8d/ef73964b-a136-493c-8a72-99d900aee7a2|/efec7ceb-b2c0-4f41-8d87-95c015c24e8d/ef73964b-a136-493c-8a72-99d900aee7a2|/efec7ceb-b2c0-4f41-8d87-95c015c24e8d/2c26d084-a29e-4f5b-a610-16d40307a106",
-        "Datasheet page 8, to be connected to VS- for low bandwith mode"
-      ],
-      [
-        "pin_to_pin|1524000|1524000|32457344-e6db-4b97-b5b3-658ce4944b4d|e92f4475-9bd0-4300-9f35-e3d9a2a2d3a8|/efec7ceb-b2c0-4f41-8d87-95c015c24e8d/79ad7164-b24f-45a9-ab23-a2080944c7b2|/efec7ceb-b2c0-4f41-8d87-95c015c24e8d/79ad7164-b24f-45a9-ab23-a2080944c7b2|/efec7ceb-b2c0-4f41-8d87-95c015c24e8d",
-        "power supply"
-      ],
-      [
-        "pin_to_pin|1524000|1524000|32457344-e6db-4b97-b5b3-658ce4944b4d|e92f4475-9bd0-4300-9f35-e3d9a2a2d3a8|/efec7ceb-b2c0-4f41-8d87-95c015c24e8d/ef73964b-a136-493c-8a72-99d900aee7a2|/efec7ceb-b2c0-4f41-8d87-95c015c24e8d/ef73964b-a136-493c-8a72-99d900aee7a2|/efec7ceb-b2c0-4f41-8d87-95c015c24e8d",
-        "Power supply pin"
-      ],
-      [
-        "pin_to_pin|1524000|698500|968b0e18-c69c-45c7-b739-9ccb18bdc118|e92f4475-9bd0-4300-9f35-e3d9a2a2d3a8|/efec7ceb-b2c0-4f41-8d87-95c015c24e8d/79ad7164-b24f-45a9-ab23-a2080944c7b2|/efec7ceb-b2c0-4f41-8d87-95c015c24e8d/79ad7164-b24f-45a9-ab23-a2080944c7b2|/efec7ceb-b2c0-4f41-8d87-95c015c24e8d",
-        "power supply"
-      ],
-      [
-        "pin_to_pin|1524000|698500|968b0e18-c69c-45c7-b739-9ccb18bdc118|e92f4475-9bd0-4300-9f35-e3d9a2a2d3a8|/efec7ceb-b2c0-4f41-8d87-95c015c24e8d/ef73964b-a136-493c-8a72-99d900aee7a2|/efec7ceb-b2c0-4f41-8d87-95c015c24e8d/ef73964b-a136-493c-8a72-99d900aee7a2|/efec7ceb-b2c0-4f41-8d87-95c015c24e8d",
-        "Power supply pin"
-      ],
-      [
-        "pin_to_pin|1701800|457200|acb3908a-4e5f-48d4-b8f9-40085d8078c2|086a79d2-45fe-4b9c-a6ee-6e042f178f7e|/efec7ceb-b2c0-4f41-8d87-95c015c24e8d/2c26d084-a29e-4f5b-a610-16d40307a106|/efec7ceb-b2c0-4f41-8d87-95c015c24e8d/2c26d084-a29e-4f5b-a610-16d40307a106|/efec7ceb-b2c0-4f41-8d87-95c015c24e8d/2c26d084-a29e-4f5b-a610-16d40307a106",
-        "Datasheet page 3, ST pin to be pulled to GND when not in use"
-      ],
-      [
-        "pin_to_pin|1727200|609600|a7a255ff-a1fb-4004-9f9f-a5c7aad8e22a|086a79d2-45fe-4b9c-a6ee-6e042f178f7e|/efec7ceb-b2c0-4f41-8d87-95c015c24e8d/4e88bd38-7d9f-43d6-86ad-a6b8fae615bd|/efec7ceb-b2c0-4f41-8d87-95c015c24e8d/4e88bd38-7d9f-43d6-86ad-a6b8fae615bd|/efec7ceb-b2c0-4f41-8d87-95c015c24e8d/2c26d084-a29e-4f5b-a610-16d40307a106",
-        "Datasheet page 8, to be connected to VS- for low bandwith mode"
-      ],
-      [
-        "pin_to_pin|1727200|609600|a7a255ff-a1fb-4004-9f9f-a5c7aad8e22a|086a79d2-45fe-4b9c-a6ee-6e042f178f7e|/efec7ceb-b2c0-4f41-8d87-95c015c24e8d/aa758285-b307-4533-8436-04aed6ccb353|/efec7ceb-b2c0-4f41-8d87-95c015c24e8d/aa758285-b307-4533-8436-04aed6ccb353|/efec7ceb-b2c0-4f41-8d87-95c015c24e8d/2c26d084-a29e-4f5b-a610-16d40307a106",
-        "datasheet page 8, to be conencted to VS- for low bandwith mode"
-      ],
-      [
-        "pin_to_pin|1727200|762000|5274f716-4557-4b35-a818-8c14c4660940|086a79d2-45fe-4b9c-a6ee-6e042f178f7e|/efec7ceb-b2c0-4f41-8d87-95c015c24e8d/4e88bd38-7d9f-43d6-86ad-a6b8fae615bd|/efec7ceb-b2c0-4f41-8d87-95c015c24e8d/4e88bd38-7d9f-43d6-86ad-a6b8fae615bd|/efec7ceb-b2c0-4f41-8d87-95c015c24e8d/2c26d084-a29e-4f5b-a610-16d40307a106",
-        "Datasheet page 8, to be connected to VS- for low bandwith mode"
-      ],
-      [
-        "pin_to_pin|1727200|762000|5274f716-4557-4b35-a818-8c14c4660940|086a79d2-45fe-4b9c-a6ee-6e042f178f7e|/efec7ceb-b2c0-4f41-8d87-95c015c24e8d/aa758285-b307-4533-8436-04aed6ccb353|/efec7ceb-b2c0-4f41-8d87-95c015c24e8d/aa758285-b307-4533-8436-04aed6ccb353|/efec7ceb-b2c0-4f41-8d87-95c015c24e8d/2c26d084-a29e-4f5b-a610-16d40307a106",
-        "datasheet page 8, to be conencted to VS- for low bandwith mode"
-      ],
-      [
-        "pin_to_pin|1803400|1854200|c2445bb4-f6a9-4f23-aa74-d3fc29841e4c|086a79d2-45fe-4b9c-a6ee-6e042f178f7e|/efec7ceb-b2c0-4f41-8d87-95c015c24e8d/4e88bd38-7d9f-43d6-86ad-a6b8fae615bd|/efec7ceb-b2c0-4f41-8d87-95c015c24e8d/4e88bd38-7d9f-43d6-86ad-a6b8fae615bd|/efec7ceb-b2c0-4f41-8d87-95c015c24e8d/2c26d084-a29e-4f5b-a610-16d40307a106",
-        "Datasheet page 8, to be connected to VS- for low bandwith mode"
-      ],
-      [
-        "pin_to_pin|1803400|1854200|c2445bb4-f6a9-4f23-aa74-d3fc29841e4c|086a79d2-45fe-4b9c-a6ee-6e042f178f7e|/efec7ceb-b2c0-4f41-8d87-95c015c24e8d/aa758285-b307-4533-8436-04aed6ccb353|/efec7ceb-b2c0-4f41-8d87-95c015c24e8d/aa758285-b307-4533-8436-04aed6ccb353|/efec7ceb-b2c0-4f41-8d87-95c015c24e8d/2c26d084-a29e-4f5b-a610-16d40307a106",
-        "datasheet page 8, to be conencted to VS- for low bandwith mode"
-      ],
-      [
-        "pin_to_pin|1803400|2006600|ba8c98d6-1d7b-4255-a58a-af9f9430dd56|086a79d2-45fe-4b9c-a6ee-6e042f178f7e|/efec7ceb-b2c0-4f41-8d87-95c015c24e8d/4e88bd38-7d9f-43d6-86ad-a6b8fae615bd|/efec7ceb-b2c0-4f41-8d87-95c015c24e8d/4e88bd38-7d9f-43d6-86ad-a6b8fae615bd|/efec7ceb-b2c0-4f41-8d87-95c015c24e8d/2c26d084-a29e-4f5b-a610-16d40307a106",
-        "Datasheet page 8, to be connected to VS- for low bandwith mode"
-      ],
-      [
-        "pin_to_pin|1803400|2006600|ba8c98d6-1d7b-4255-a58a-af9f9430dd56|086a79d2-45fe-4b9c-a6ee-6e042f178f7e|/efec7ceb-b2c0-4f41-8d87-95c015c24e8d/aa758285-b307-4533-8436-04aed6ccb353|/efec7ceb-b2c0-4f41-8d87-95c015c24e8d/aa758285-b307-4533-8436-04aed6ccb353|/efec7ceb-b2c0-4f41-8d87-95c015c24e8d/2c26d084-a29e-4f5b-a610-16d40307a106",
-        "datasheet page 8, to be conencted to VS- for low bandwith mode"
-      ],
-      [
-        "pin_to_pin|2082800|711200|73012bca-6683-4b4b-897c-b8411d6dbdf1|086a79d2-45fe-4b9c-a6ee-6e042f178f7e|/efec7ceb-b2c0-4f41-8d87-95c015c24e8d/4e88bd38-7d9f-43d6-86ad-a6b8fae615bd|/efec7ceb-b2c0-4f41-8d87-95c015c24e8d/4e88bd38-7d9f-43d6-86ad-a6b8fae615bd|/efec7ceb-b2c0-4f41-8d87-95c015c24e8d/2c26d084-a29e-4f5b-a610-16d40307a106",
-        "Refernce input"
-      ],
-      [
-        "pin_to_pin|2082800|711200|73012bca-6683-4b4b-897c-b8411d6dbdf1|086a79d2-45fe-4b9c-a6ee-6e042f178f7e|/efec7ceb-b2c0-4f41-8d87-95c015c24e8d/aa758285-b307-4533-8436-04aed6ccb353|/efec7ceb-b2c0-4f41-8d87-95c015c24e8d/aa758285-b307-4533-8436-04aed6ccb353|/efec7ceb-b2c0-4f41-8d87-95c015c24e8d/2c26d084-a29e-4f5b-a610-16d40307a106",
-        "reference input"
-      ],
-      [
-        "pin_to_pin|2082800|762000|ecbbc147-646b-4f95-ba7e-352192dfac52|e92f4475-9bd0-4300-9f35-e3d9a2a2d3a8|/efec7ceb-b2c0-4f41-8d87-95c015c24e8d/4e88bd38-7d9f-43d6-86ad-a6b8fae615bd|/efec7ceb-b2c0-4f41-8d87-95c015c24e8d/4e88bd38-7d9f-43d6-86ad-a6b8fae615bd|/efec7ceb-b2c0-4f41-8d87-95c015c24e8d",
-        "reference input"
-      ],
-      [
-        "pin_to_pin|2082800|762000|ecbbc147-646b-4f95-ba7e-352192dfac52|e92f4475-9bd0-4300-9f35-e3d9a2a2d3a8|/efec7ceb-b2c0-4f41-8d87-95c015c24e8d/aa758285-b307-4533-8436-04aed6ccb353|/efec7ceb-b2c0-4f41-8d87-95c015c24e8d/aa758285-b307-4533-8436-04aed6ccb353|/efec7ceb-b2c0-4f41-8d87-95c015c24e8d",
-        "power supply"
-      ],
-      [
-        "pin_to_pin|2159000|1955800|bcc6dbb5-5d08-4a28-8ac3-fef7a8f2165a|086a79d2-45fe-4b9c-a6ee-6e042f178f7e|/efec7ceb-b2c0-4f41-8d87-95c015c24e8d/4e88bd38-7d9f-43d6-86ad-a6b8fae615bd|/efec7ceb-b2c0-4f41-8d87-95c015c24e8d/4e88bd38-7d9f-43d6-86ad-a6b8fae615bd|/efec7ceb-b2c0-4f41-8d87-95c015c24e8d/2c26d084-a29e-4f5b-a610-16d40307a106",
-        "reference input"
-      ],
-      [
-        "pin_to_pin|2159000|1955800|bcc6dbb5-5d08-4a28-8ac3-fef7a8f2165a|086a79d2-45fe-4b9c-a6ee-6e042f178f7e|/efec7ceb-b2c0-4f41-8d87-95c015c24e8d/aa758285-b307-4533-8436-04aed6ccb353|/efec7ceb-b2c0-4f41-8d87-95c015c24e8d/aa758285-b307-4533-8436-04aed6ccb353|/efec7ceb-b2c0-4f41-8d87-95c015c24e8d/2c26d084-a29e-4f5b-a610-16d40307a106",
-        "reference input"
-      ],
-      [
-        "pin_to_pin|2159000|2006600|417752b5-7b5d-4c0b-892c-90b94f05e114|e92f4475-9bd0-4300-9f35-e3d9a2a2d3a8|/efec7ceb-b2c0-4f41-8d87-95c015c24e8d/4e88bd38-7d9f-43d6-86ad-a6b8fae615bd|/efec7ceb-b2c0-4f41-8d87-95c015c24e8d/4e88bd38-7d9f-43d6-86ad-a6b8fae615bd|/efec7ceb-b2c0-4f41-8d87-95c015c24e8d",
-        "power input"
-      ],
-      [
-        "pin_to_pin|2159000|2006600|417752b5-7b5d-4c0b-892c-90b94f05e114|e92f4475-9bd0-4300-9f35-e3d9a2a2d3a8|/efec7ceb-b2c0-4f41-8d87-95c015c24e8d/aa758285-b307-4533-8436-04aed6ccb353|/efec7ceb-b2c0-4f41-8d87-95c015c24e8d/aa758285-b307-4533-8436-04aed6ccb353|/efec7ceb-b2c0-4f41-8d87-95c015c24e8d",
-        "power supply"
-      ],
-      [
-        "pin_to_pin|622300|1003300|cbcdfec6-e53a-494e-8c8b-e5b16a423a57|086a79d2-45fe-4b9c-a6ee-6e042f178f7e|/efec7ceb-b2c0-4f41-8d87-95c015c24e8d/79ad7164-b24f-45a9-ab23-a2080944c7b2|/efec7ceb-b2c0-4f41-8d87-95c015c24e8d/79ad7164-b24f-45a9-ab23-a2080944c7b2|/efec7ceb-b2c0-4f41-8d87-95c015c24e8d/2c26d084-a29e-4f5b-a610-16d40307a106",
-        "used for temperature sensor"
-      ],
-      [
-        "pin_to_pin|622300|1003300|cbcdfec6-e53a-494e-8c8b-e5b16a423a57|086a79d2-45fe-4b9c-a6ee-6e042f178f7e|/efec7ceb-b2c0-4f41-8d87-95c015c24e8d/ef73964b-a136-493c-8a72-99d900aee7a2|/efec7ceb-b2c0-4f41-8d87-95c015c24e8d/ef73964b-a136-493c-8a72-99d900aee7a2|/efec7ceb-b2c0-4f41-8d87-95c015c24e8d/2c26d084-a29e-4f5b-a610-16d40307a106",
-        "Connector used for measurement"
-      ],
-      [
-        "pin_to_pin|622300|977900|1b2579ce-9687-4dbf-920d-cb9363776e7a|e27980d2-a112-4c5e-bca3-657a23603fab|/efec7ceb-b2c0-4f41-8d87-95c015c24e8d/79ad7164-b24f-45a9-ab23-a2080944c7b2|/efec7ceb-b2c0-4f41-8d87-95c015c24e8d/79ad7164-b24f-45a9-ab23-a2080944c7b2|/efec7ceb-b2c0-4f41-8d87-95c015c24e8d/79ad7164-b24f-45a9-ab23-a2080944c7b2",
-        "used for temperature sensor"
-      ],
-      [
-        "pin_to_pin|622300|977900|1b2579ce-9687-4dbf-920d-cb9363776e7a|e27980d2-a112-4c5e-bca3-657a23603fab|/efec7ceb-b2c0-4f41-8d87-95c015c24e8d/ef73964b-a136-493c-8a72-99d900aee7a2|/efec7ceb-b2c0-4f41-8d87-95c015c24e8d/ef73964b-a136-493c-8a72-99d900aee7a2|/efec7ceb-b2c0-4f41-8d87-95c015c24e8d/ef73964b-a136-493c-8a72-99d900aee7a2",
-        "Connector used for measurement"
-      ],
-      [
-        "pin_to_pin|673100|1803400|719be60d-aadd-46ec-b7c0-75d28947b670|dbe4546a-8b2d-4ad7-8484-7c7513b94bda|/efec7ceb-b2c0-4f41-8d87-95c015c24e8d/79ad7164-b24f-45a9-ab23-a2080944c7b2|/efec7ceb-b2c0-4f41-8d87-95c015c24e8d/79ad7164-b24f-45a9-ab23-a2080944c7b2|/efec7ceb-b2c0-4f41-8d87-95c015c24e8d/79ad7164-b24f-45a9-ab23-a2080944c7b2",
-        "used for temperature sensor"
-      ],
-      [
-        "pin_to_pin|673100|1803400|719be60d-aadd-46ec-b7c0-75d28947b670|dbe4546a-8b2d-4ad7-8484-7c7513b94bda|/efec7ceb-b2c0-4f41-8d87-95c015c24e8d/ef73964b-a136-493c-8a72-99d900aee7a2|/efec7ceb-b2c0-4f41-8d87-95c015c24e8d/ef73964b-a136-493c-8a72-99d900aee7a2|/efec7ceb-b2c0-4f41-8d87-95c015c24e8d/ef73964b-a136-493c-8a72-99d900aee7a2",
-        "Connector used for measurement"
-      ],
-      [
-        "pin_to_pin|673100|1828800|4dec55c8-2df3-4909-9bc8-f1b844825072|086a79d2-45fe-4b9c-a6ee-6e042f178f7e|/efec7ceb-b2c0-4f41-8d87-95c015c24e8d/79ad7164-b24f-45a9-ab23-a2080944c7b2|/efec7ceb-b2c0-4f41-8d87-95c015c24e8d/79ad7164-b24f-45a9-ab23-a2080944c7b2|/efec7ceb-b2c0-4f41-8d87-95c015c24e8d/2c26d084-a29e-4f5b-a610-16d40307a106",
-        "used for temperature sensor"
-      ],
-      [
-        "pin_to_pin|673100|1828800|4dec55c8-2df3-4909-9bc8-f1b844825072|086a79d2-45fe-4b9c-a6ee-6e042f178f7e|/efec7ceb-b2c0-4f41-8d87-95c015c24e8d/ef73964b-a136-493c-8a72-99d900aee7a2|/efec7ceb-b2c0-4f41-8d87-95c015c24e8d/ef73964b-a136-493c-8a72-99d900aee7a2|/efec7ceb-b2c0-4f41-8d87-95c015c24e8d/2c26d084-a29e-4f5b-a610-16d40307a106",
-        "Connector used for measurement"
+        "power_pin_not_driven|1460500|723900|5d6d98eb-49a5-4924-a615-4522c9e8156d|00000000-0000-0000-0000-000000000000|/efec7ceb-b2c0-4f41-8d87-95c015c24e8d/2c26d084-a29e-4f5b-a610-16d40307a106|/efec7ceb-b2c0-4f41-8d87-95c015c24e8d/2c26d084-a29e-4f5b-a610-16d40307a106|",
+        "IN/OUT Power pin"
       ]
     ],
     "meta": {
@@ -619,9 +478,10 @@
       "no_connect_dangling": "warning",
       "pin_not_connected": "error",
       "pin_not_driven": "error",
-      "pin_to_pin": "error",
+      "pin_to_pin": "warning",
       "power_pin_not_driven": "error",
       "same_local_global_label": "warning",
+      "same_local_global_power": "warning",
       "similar_label_and_power": "warning",
       "similar_labels": "warning",
       "similar_power": "warning",
@@ -669,8 +529,8 @@
     "meta": {
       "version": 5
     },
-    "net_colors": null,
-    "netclass_assignments": null,
+    "net_colors": {},
+    "netclass_assignments": {},
     "netclass_patterns": []
   },
   "pcbnew": {
@@ -764,78 +624,12 @@
           "label": "Datasheet",
           "name": "Datasheet",
           "show": true
-        },
-        {
-          "group_by": false,
-          "label": "MP",
-          "name": "MP",
-          "show": false
-        },
-        {
-          "group_by": false,
-          "label": "Note",
-          "name": "Note",
-          "show": false
-        },
-        {
-          "group_by": false,
-          "label": "Package",
-          "name": "Package",
-          "show": true
-        },
-        {
-          "group_by": false,
-          "label": "Price",
-          "name": "Price",
-          "show": false
-        },
-        {
-          "group_by": false,
-          "label": "Sim.Pins",
-          "name": "Sim.Pins",
-          "show": false
-        },
-        {
-          "group_by": false,
-          "label": "SnapEDA_Link",
-          "name": "SnapEDA_Link",
-          "show": false
-        },
-        {
-          "group_by": false,
-          "label": "MF",
-          "name": "MF",
-          "show": false
-        },
-        {
-          "group_by": false,
-          "label": "Description",
-          "name": "Description",
-          "show": false
-        },
-        {
-          "group_by": false,
-          "label": "Check_prices",
-          "name": "Check_prices",
-          "show": false
-        },
-        {
-          "group_by": false,
-          "label": "#",
-          "name": "${ITEM_NUMBER}",
-          "show": false
-        },
-        {
-          "group_by": false,
-          "label": "Availability",
-          "name": "Availability",
-          "show": false
         }
       ],
       "filter_string": "",
       "group_symbols": true,
       "include_excluded_from_bom": true,
-      "name": "",
+      "name": "Default Editing",
       "sort_asc": true,
       "sort_field": "Reference"
     },
@@ -880,7 +674,7 @@
         "uuid": "efec7ceb-b2c0-4f41-8d87-95c015c24e8d"
       }
     ],
-    "used_designators": "H1,TH1-4,#FLG1-16,R1-103,J1-21,U1-20,#PWR1-150,#PWR165-181,D1-15,C1-85,JP1-10,TP1-52,Q1-4",
+    "used_designators": "#FLG1,#FLG3-4,#PWR1-164,#PWR172-173,#PWR180-205,C1-86,D1-4,D11,D15-27,H1,J1-29,JP1-7,Q1-4,R1-119,TH1-2,TP1-52,U1-23",
     "variants": []
   },
   "sheets": [
