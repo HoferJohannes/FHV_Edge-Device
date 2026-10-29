@@ -7164,7 +7164,7 @@
 			(embedded_fonts no)
 		)
 	)
-	(text "2 Hz Sallen-Key\nButterworth: R = 169 k, Cfeedback = 680n,\nCgnd = 330 n (AGND), film/C0G"
+	(text "2 Hz Sallen-Key\nButterworth: R = 169 k, Cfeedback = 680n,\nCgnd = 330 n (AGND)"
 		(exclude_from_sim no)
 		(at 308.102 35.052 0)
 		(effects
@@ -7214,6 +7214,19 @@
 		)
 		(uuid "52b5e615-c49a-4c86-b329-d9ec02649fd4")
 	)
+	(text "PT1000 - not USB"
+		(exclude_from_sim no)
+		(at 27.178 54.356 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+				(thickness 0.254)
+				(bold yes)
+				(italic yes)
+			)
+		)
+		(uuid "549c3ec5-eda2-4b9f-98f0-dbb7274a3c8f")
+	)
 	(text "Shield"
 		(exclude_from_sim no)
 		(at 79.248 72.898 0)
@@ -7257,7 +7270,7 @@
 	)
 	(text "PT1000 (4-wire)\nForce pair carries 250 µA, sense pair only nA\nScrew terminal or USB-A"
 		(exclude_from_sim no)
-		(at 47.244 50.546 0)
+		(at 46.99 46.736 0)
 		(effects
 			(font
 				(size 1.524 1.524)
@@ -7364,6 +7377,19 @@
 			)
 		)
 		(uuid "d6331f03-e24f-42cf-8877-e08bbcc4335a")
+	)
+	(text "PT1000 - not USB"
+		(exclude_from_sim no)
+		(at 28.194 181.864 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+				(thickness 0.254)
+				(bold yes)
+				(italic yes)
+			)
+		)
+		(uuid "dfb74dfa-0700-4e3e-a619-f2f2e7f88555")
 	)
 	(text "Channel 2"
 		(exclude_from_sim no)
@@ -10441,7 +10467,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "012f7340-9af7-40b9-9889-c215dc655181")
-		(property "Reference" "R64"
+		(property "Reference" "R70"
 			(at 111.76 233.934 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10503,11 +10529,11 @@
 		(instances
 			(project "FHV_Edge-Device"
 				(path "/efec7ceb-b2c0-4f41-8d87-95c015c24e8d/4e88bd38-7d9f-43d6-86ad-a6b8fae615bd"
-					(reference "R64")
+					(reference "R70")
 					(unit 1)
 				)
 				(path "/efec7ceb-b2c0-4f41-8d87-95c015c24e8d/aa758285-b307-4533-8436-04aed6ccb353"
-					(reference "R92")
+					(reference "R100")
 					(unit 1)
 				)
 			)
@@ -10525,7 +10551,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "02ce152d-c6e9-46d1-aadb-b35925e286e5")
-		(property "Reference" "#PWR0107"
+		(property "Reference" "#PWR0129"
 			(at 149.86 218.44 0)
 			(hide yes)
 			(show_name no)
@@ -10585,11 +10611,11 @@
 		(instances
 			(project "FHV_Edge-Device"
 				(path "/efec7ceb-b2c0-4f41-8d87-95c015c24e8d/4e88bd38-7d9f-43d6-86ad-a6b8fae615bd"
-					(reference "#PWR0107")
+					(reference "#PWR0129")
 					(unit 1)
 				)
 				(path "/efec7ceb-b2c0-4f41-8d87-95c015c24e8d/aa758285-b307-4533-8436-04aed6ccb353"
-					(reference "#PWR0143")
+					(reference "#PWR0177")
 					(unit 1)
 				)
 			)
@@ -10606,7 +10632,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "04319181-a94f-4368-8ec9-1be120b2d54e")
-		(property "Reference" "#PWR0194"
+		(property "Reference" "#PWR0118"
 			(at 123.19 201.93 0)
 			(hide yes)
 			(show_name no)
@@ -10666,11 +10692,11 @@
 		(instances
 			(project "FHV_Edge-Device"
 				(path "/efec7ceb-b2c0-4f41-8d87-95c015c24e8d/4e88bd38-7d9f-43d6-86ad-a6b8fae615bd"
-					(reference "#PWR0194")
+					(reference "#PWR0118")
 					(unit 1)
 				)
 				(path "/efec7ceb-b2c0-4f41-8d87-95c015c24e8d/aa758285-b307-4533-8436-04aed6ccb353"
-					(reference "#PWR0196")
+					(reference "#PWR0166")
 					(unit 1)
 				)
 			)
@@ -10689,7 +10715,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "0728fe2e-8690-431c-83d4-155e04ede20c")
-		(property "Reference" "#PWR0118"
+		(property "Reference" "#PWR0140"
 			(at 223.52 207.01 0)
 			(hide yes)
 			(show_name no)
@@ -10749,11 +10775,11 @@
 		(instances
 			(project "FHV_Edge-Device"
 				(path "/efec7ceb-b2c0-4f41-8d87-95c015c24e8d/4e88bd38-7d9f-43d6-86ad-a6b8fae615bd"
-					(reference "#PWR0118")
+					(reference "#PWR0140")
 					(unit 1)
 				)
 				(path "/efec7ceb-b2c0-4f41-8d87-95c015c24e8d/aa758285-b307-4533-8436-04aed6ccb353"
-					(reference "#PWR0154")
+					(reference "#PWR0188")
 					(unit 1)
 				)
 			)
@@ -10771,7 +10797,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "09cffd15-31ba-4c4d-8a32-dd4fec4180d1")
-		(property "Reference" "#PWR095"
+		(property "Reference" "#PWR0105"
 			(at 87.63 52.07 0)
 			(hide yes)
 			(show_name no)
@@ -10831,11 +10857,11 @@
 		(instances
 			(project "FHV_Edge-Device"
 				(path "/efec7ceb-b2c0-4f41-8d87-95c015c24e8d/4e88bd38-7d9f-43d6-86ad-a6b8fae615bd"
-					(reference "#PWR095")
+					(reference "#PWR0105")
 					(unit 1)
 				)
 				(path "/efec7ceb-b2c0-4f41-8d87-95c015c24e8d/aa758285-b307-4533-8436-04aed6ccb353"
-					(reference "#PWR0131")
+					(reference "#PWR0153")
 					(unit 1)
 				)
 			)
@@ -10853,7 +10879,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "0e8e2794-9087-4b0a-86d0-70e25279ee8c")
-		(property "Reference" "#PWR0121"
+		(property "Reference" "#PWR0143"
 			(at 303.53 78.74 0)
 			(hide yes)
 			(show_name no)
@@ -10913,11 +10939,11 @@
 		(instances
 			(project "FHV_Edge-Device"
 				(path "/efec7ceb-b2c0-4f41-8d87-95c015c24e8d/4e88bd38-7d9f-43d6-86ad-a6b8fae615bd"
-					(reference "#PWR0121")
+					(reference "#PWR0143")
 					(unit 1)
 				)
 				(path "/efec7ceb-b2c0-4f41-8d87-95c015c24e8d/aa758285-b307-4533-8436-04aed6ccb353"
-					(reference "#PWR0157")
+					(reference "#PWR0191")
 					(unit 1)
 				)
 			)
@@ -11018,7 +11044,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "119934e4-be59-4bc3-947c-bfc1fb177403")
-		(property "Reference" "#PWR096"
+		(property "Reference" "#PWR0106"
 			(at 87.63 86.36 0)
 			(hide yes)
 			(show_name no)
@@ -11078,11 +11104,11 @@
 		(instances
 			(project "FHV_Edge-Device"
 				(path "/efec7ceb-b2c0-4f41-8d87-95c015c24e8d/4e88bd38-7d9f-43d6-86ad-a6b8fae615bd"
-					(reference "#PWR096")
+					(reference "#PWR0106")
 					(unit 1)
 				)
 				(path "/efec7ceb-b2c0-4f41-8d87-95c015c24e8d/aa758285-b307-4533-8436-04aed6ccb353"
-					(reference "#PWR0132")
+					(reference "#PWR0154")
 					(unit 1)
 				)
 			)
@@ -11101,7 +11127,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "11d2595c-ef75-44a9-8923-0771b413e315")
-		(property "Reference" "#PWR0103"
+		(property "Reference" "#PWR0122"
 			(at 134.62 92.71 0)
 			(hide yes)
 			(show_name no)
@@ -11161,11 +11187,11 @@
 		(instances
 			(project "FHV_Edge-Device"
 				(path "/efec7ceb-b2c0-4f41-8d87-95c015c24e8d/4e88bd38-7d9f-43d6-86ad-a6b8fae615bd"
-					(reference "#PWR0103")
+					(reference "#PWR0122")
 					(unit 1)
 				)
 				(path "/efec7ceb-b2c0-4f41-8d87-95c015c24e8d/aa758285-b307-4533-8436-04aed6ccb353"
-					(reference "#PWR0139")
+					(reference "#PWR0170")
 					(unit 1)
 				)
 			)
@@ -11182,7 +11208,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "1513def9-5506-4462-bc44-85f6fc75b324")
-		(property "Reference" "#PWR0203"
+		(property "Reference" "#PWR0121"
 			(at 129.54 91.44 0)
 			(hide yes)
 			(show_name no)
@@ -11242,11 +11268,11 @@
 		(instances
 			(project "FHV_Edge-Device"
 				(path "/efec7ceb-b2c0-4f41-8d87-95c015c24e8d/4e88bd38-7d9f-43d6-86ad-a6b8fae615bd"
-					(reference "#PWR0203")
+					(reference "#PWR0121")
 					(unit 1)
 				)
 				(path "/efec7ceb-b2c0-4f41-8d87-95c015c24e8d/aa758285-b307-4533-8436-04aed6ccb353"
-					(reference "#PWR0205")
+					(reference "#PWR0169")
 					(unit 1)
 				)
 			)
@@ -11367,7 +11393,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "183bf17e-9ac6-47ae-b337-d14f828db83a")
-		(property "Reference" "R79"
+		(property "Reference" "R82"
 			(at 243.84 190.4999 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11431,11 +11457,11 @@
 		(instances
 			(project "FHV_Edge-Device"
 				(path "/efec7ceb-b2c0-4f41-8d87-95c015c24e8d/4e88bd38-7d9f-43d6-86ad-a6b8fae615bd"
-					(reference "R79")
+					(reference "R82")
 					(unit 1)
 				)
 				(path "/efec7ceb-b2c0-4f41-8d87-95c015c24e8d/aa758285-b307-4533-8436-04aed6ccb353"
-					(reference "R107")
+					(reference "R112")
 					(unit 1)
 				)
 			)
@@ -11556,7 +11582,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "19b30ad3-c997-4639-aa40-7d8a43f4e28d")
-		(property "Reference" "R81"
+		(property "Reference" "R84"
 			(at 274.32 190.4999 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11620,11 +11646,11 @@
 		(instances
 			(project "FHV_Edge-Device"
 				(path "/efec7ceb-b2c0-4f41-8d87-95c015c24e8d/4e88bd38-7d9f-43d6-86ad-a6b8fae615bd"
-					(reference "R81")
+					(reference "R84")
 					(unit 1)
 				)
 				(path "/efec7ceb-b2c0-4f41-8d87-95c015c24e8d/aa758285-b307-4533-8436-04aed6ccb353"
-					(reference "R109")
+					(reference "R114")
 					(unit 1)
 				)
 			)
@@ -11643,7 +11669,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "1c465b09-5031-4338-b078-61af0c778d8a")
-		(property "Reference" "C54"
+		(property "Reference" "C56"
 			(at 281.94 123.1899 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11707,11 +11733,11 @@
 		(instances
 			(project "FHV_Edge-Device"
 				(path "/efec7ceb-b2c0-4f41-8d87-95c015c24e8d/4e88bd38-7d9f-43d6-86ad-a6b8fae615bd"
-					(reference "C54")
+					(reference "C56")
 					(unit 1)
 				)
 				(path "/efec7ceb-b2c0-4f41-8d87-95c015c24e8d/aa758285-b307-4533-8436-04aed6ccb353"
-					(reference "C73")
+					(reference "C75")
 					(unit 1)
 				)
 			)
@@ -11730,7 +11756,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "1ce3ab53-dc13-4cfd-be55-a0555330e780")
-		(property "Reference" "R76"
+		(property "Reference" "R79"
 			(at 226.06 184.1499 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11794,11 +11820,11 @@
 		(instances
 			(project "FHV_Edge-Device"
 				(path "/efec7ceb-b2c0-4f41-8d87-95c015c24e8d/4e88bd38-7d9f-43d6-86ad-a6b8fae615bd"
-					(reference "R76")
+					(reference "R79")
 					(unit 1)
 				)
 				(path "/efec7ceb-b2c0-4f41-8d87-95c015c24e8d/aa758285-b307-4533-8436-04aed6ccb353"
-					(reference "R104")
+					(reference "R109")
 					(unit 1)
 				)
 			)
@@ -11817,7 +11843,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "1eab0da9-6697-4295-83ac-6d858b2cade4")
-		(property "Reference" "#PWR0117"
+		(property "Reference" "#PWR0139"
 			(at 219.71 229.87 0)
 			(hide yes)
 			(show_name no)
@@ -11877,11 +11903,11 @@
 		(instances
 			(project "FHV_Edge-Device"
 				(path "/efec7ceb-b2c0-4f41-8d87-95c015c24e8d/4e88bd38-7d9f-43d6-86ad-a6b8fae615bd"
-					(reference "#PWR0117")
+					(reference "#PWR0139")
 					(unit 1)
 				)
 				(path "/efec7ceb-b2c0-4f41-8d87-95c015c24e8d/aa758285-b307-4533-8436-04aed6ccb353"
-					(reference "#PWR0153")
+					(reference "#PWR0187")
 					(unit 1)
 				)
 			)
@@ -11900,7 +11926,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "1fcabaac-b54b-4b4b-9b93-523270ded7ff")
-		(property "Reference" "C56"
+		(property "Reference" "C58"
 			(at 309.88 186.6899 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11964,11 +11990,11 @@
 		(instances
 			(project "FHV_Edge-Device"
 				(path "/efec7ceb-b2c0-4f41-8d87-95c015c24e8d/4e88bd38-7d9f-43d6-86ad-a6b8fae615bd"
-					(reference "C56")
+					(reference "C58")
 					(unit 1)
 				)
 				(path "/efec7ceb-b2c0-4f41-8d87-95c015c24e8d/aa758285-b307-4533-8436-04aed6ccb353"
-					(reference "C75")
+					(reference "C77")
 					(unit 1)
 				)
 			)
@@ -11986,7 +12012,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "255d70d5-12a9-4e4d-b3c3-452055a57f71")
-		(property "Reference" "R70"
+		(property "Reference" "R72"
 			(at 113.03 194.564 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -12048,11 +12074,11 @@
 		(instances
 			(project "FHV_Edge-Device"
 				(path "/efec7ceb-b2c0-4f41-8d87-95c015c24e8d/4e88bd38-7d9f-43d6-86ad-a6b8fae615bd"
-					(reference "R70")
+					(reference "R72")
 					(unit 1)
 				)
 				(path "/efec7ceb-b2c0-4f41-8d87-95c015c24e8d/aa758285-b307-4533-8436-04aed6ccb353"
-					(reference "R98")
+					(reference "R102")
 					(unit 1)
 				)
 			)
@@ -12069,7 +12095,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "2a2e46f7-6928-40cb-b963-342fb3f6bd72")
-		(property "Reference" "#PWR0190"
+		(property "Reference" "#PWR0117"
 			(at 123.19 190.5 0)
 			(hide yes)
 			(show_name no)
@@ -12129,11 +12155,11 @@
 		(instances
 			(project "FHV_Edge-Device"
 				(path "/efec7ceb-b2c0-4f41-8d87-95c015c24e8d/4e88bd38-7d9f-43d6-86ad-a6b8fae615bd"
-					(reference "#PWR0190")
+					(reference "#PWR0117")
 					(unit 1)
 				)
 				(path "/efec7ceb-b2c0-4f41-8d87-95c015c24e8d/aa758285-b307-4533-8436-04aed6ccb353"
-					(reference "#PWR0192")
+					(reference "#PWR0165")
 					(unit 1)
 				)
 			)
@@ -12152,7 +12178,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "2b8af34d-e2ee-4324-92b4-519432cceb3e")
-		(property "Reference" "#PWR0120"
+		(property "Reference" "#PWR0142"
 			(at 290.83 147.32 0)
 			(hide yes)
 			(show_name no)
@@ -12212,11 +12238,11 @@
 		(instances
 			(project "FHV_Edge-Device"
 				(path "/efec7ceb-b2c0-4f41-8d87-95c015c24e8d/4e88bd38-7d9f-43d6-86ad-a6b8fae615bd"
-					(reference "#PWR0120")
+					(reference "#PWR0142")
 					(unit 1)
 				)
 				(path "/efec7ceb-b2c0-4f41-8d87-95c015c24e8d/aa758285-b307-4533-8436-04aed6ccb353"
-					(reference "#PWR0156")
+					(reference "#PWR0190")
 					(unit 1)
 				)
 			)
@@ -12235,7 +12261,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "2ede3ecb-5ebe-4495-aa81-cb696aaac026")
-		(property "Reference" "C60"
+		(property "Reference" "C62"
 			(at 355.6 189.2299 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -12299,11 +12325,11 @@
 		(instances
 			(project "FHV_Edge-Device"
 				(path "/efec7ceb-b2c0-4f41-8d87-95c015c24e8d/4e88bd38-7d9f-43d6-86ad-a6b8fae615bd"
-					(reference "C60")
+					(reference "C62")
 					(unit 1)
 				)
 				(path "/efec7ceb-b2c0-4f41-8d87-95c015c24e8d/aa758285-b307-4533-8436-04aed6ccb353"
-					(reference "C79")
+					(reference "C81")
 					(unit 1)
 				)
 			)
@@ -12426,7 +12452,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "31685416-771f-4877-8c56-a7df0adf20f0")
-		(property "Reference" "#PWR0102"
+		(property "Reference" "#PWR0112"
 			(at 101.6 218.44 0)
 			(hide yes)
 			(show_name no)
@@ -12486,11 +12512,11 @@
 		(instances
 			(project "FHV_Edge-Device"
 				(path "/efec7ceb-b2c0-4f41-8d87-95c015c24e8d/4e88bd38-7d9f-43d6-86ad-a6b8fae615bd"
-					(reference "#PWR0102")
+					(reference "#PWR0112")
 					(unit 1)
 				)
 				(path "/efec7ceb-b2c0-4f41-8d87-95c015c24e8d/aa758285-b307-4533-8436-04aed6ccb353"
-					(reference "#PWR0138")
+					(reference "#PWR0160")
 					(unit 1)
 				)
 			)
@@ -12680,9 +12706,8 @@
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp no)
-		(fields_autoplaced yes)
 		(uuid "349e0a04-872b-4f72-af3e-796cfa012bff")
-		(property "Reference" "#FLG015"
+		(property "Reference" "#FLG011"
 			(at 34.29 187.325 0)
 			(hide yes)
 			(show_name no)
@@ -12694,7 +12719,7 @@
 			)
 		)
 		(property "Value" "PWR_FLAG"
-			(at 34.29 184.15 0)
+			(at 34.29 185.166 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -12742,11 +12767,11 @@
 		(instances
 			(project "FHV_Edge-Device"
 				(path "/efec7ceb-b2c0-4f41-8d87-95c015c24e8d/4e88bd38-7d9f-43d6-86ad-a6b8fae615bd"
-					(reference "#FLG015")
+					(reference "#FLG011")
 					(unit 1)
 				)
 				(path "/efec7ceb-b2c0-4f41-8d87-95c015c24e8d/aa758285-b307-4533-8436-04aed6ccb353"
-					(reference "#FLG016")
+					(reference "#FLG015")
 					(unit 1)
 				)
 			)
@@ -12763,7 +12788,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "35137ef1-a9db-484b-a901-a55e42f63e5e")
-		(property "Reference" "#PWR0191"
+		(property "Reference" "#PWR0124"
 			(at 138.43 185.42 0)
 			(hide yes)
 			(show_name no)
@@ -12823,11 +12848,11 @@
 		(instances
 			(project "FHV_Edge-Device"
 				(path "/efec7ceb-b2c0-4f41-8d87-95c015c24e8d/4e88bd38-7d9f-43d6-86ad-a6b8fae615bd"
-					(reference "#PWR0191")
+					(reference "#PWR0124")
 					(unit 1)
 				)
 				(path "/efec7ceb-b2c0-4f41-8d87-95c015c24e8d/aa758285-b307-4533-8436-04aed6ccb353"
-					(reference "#PWR0193")
+					(reference "#PWR0172")
 					(unit 1)
 				)
 			)
@@ -12844,7 +12869,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "3587648d-0ff5-4821-86ec-13338646405f")
-		(property "Reference" "D26"
+		(property "Reference" "D19"
 			(at 118.872 84.074 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -12909,11 +12934,11 @@
 		(instances
 			(project "FHV_Edge-Device"
 				(path "/efec7ceb-b2c0-4f41-8d87-95c015c24e8d/4e88bd38-7d9f-43d6-86ad-a6b8fae615bd"
-					(reference "D26")
+					(reference "D19")
 					(unit 1)
 				)
 				(path "/efec7ceb-b2c0-4f41-8d87-95c015c24e8d/aa758285-b307-4533-8436-04aed6ccb353"
-					(reference "D27")
+					(reference "D25")
 					(unit 1)
 				)
 			)
@@ -12932,7 +12957,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "38200f16-5fec-4aa5-85cf-a00d75680a15")
-		(property "Reference" "#PWR0106"
+		(property "Reference" "#PWR0126"
 			(at 139.7 265.43 0)
 			(hide yes)
 			(show_name no)
@@ -12992,11 +13017,11 @@
 		(instances
 			(project "FHV_Edge-Device"
 				(path "/efec7ceb-b2c0-4f41-8d87-95c015c24e8d/4e88bd38-7d9f-43d6-86ad-a6b8fae615bd"
-					(reference "#PWR0106")
+					(reference "#PWR0126")
 					(unit 1)
 				)
 				(path "/efec7ceb-b2c0-4f41-8d87-95c015c24e8d/aa758285-b307-4533-8436-04aed6ccb353"
-					(reference "#PWR0142")
+					(reference "#PWR0174")
 					(unit 1)
 				)
 			)
@@ -13014,7 +13039,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "38ae25ae-d5c9-4441-8cea-68b1d735a53b")
-		(property "Reference" "#PWR098"
+		(property "Reference" "#PWR0108"
 			(at 92.71 212.09 0)
 			(hide yes)
 			(show_name no)
@@ -13074,11 +13099,11 @@
 		(instances
 			(project "FHV_Edge-Device"
 				(path "/efec7ceb-b2c0-4f41-8d87-95c015c24e8d/4e88bd38-7d9f-43d6-86ad-a6b8fae615bd"
-					(reference "#PWR098")
+					(reference "#PWR0108")
 					(unit 1)
 				)
 				(path "/efec7ceb-b2c0-4f41-8d87-95c015c24e8d/aa758285-b307-4533-8436-04aed6ccb353"
-					(reference "#PWR0134")
+					(reference "#PWR0156")
 					(unit 1)
 				)
 			)
@@ -13097,7 +13122,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "39a57394-c15d-4db3-b27d-44a5ecf1548b")
-		(property "Reference" "R75"
+		(property "Reference" "R78"
 			(at 218.44 67.3099 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -13161,11 +13186,11 @@
 		(instances
 			(project "FHV_Edge-Device"
 				(path "/efec7ceb-b2c0-4f41-8d87-95c015c24e8d/4e88bd38-7d9f-43d6-86ad-a6b8fae615bd"
-					(reference "R75")
+					(reference "R78")
 					(unit 1)
 				)
 				(path "/efec7ceb-b2c0-4f41-8d87-95c015c24e8d/aa758285-b307-4533-8436-04aed6ccb353"
-					(reference "R103")
+					(reference "R108")
 					(unit 1)
 				)
 			)
@@ -13183,7 +13208,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "3aac2c6e-beef-44b6-a313-4cdc1d9c9b0b")
-		(property "Reference" "R63"
+		(property "Reference" "R64"
 			(at 96.774 73.66 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -13247,11 +13272,11 @@
 		(instances
 			(project "FHV_Edge-Device"
 				(path "/efec7ceb-b2c0-4f41-8d87-95c015c24e8d/4e88bd38-7d9f-43d6-86ad-a6b8fae615bd"
-					(reference "R63")
+					(reference "R64")
 					(unit 1)
 				)
 				(path "/efec7ceb-b2c0-4f41-8d87-95c015c24e8d/aa758285-b307-4533-8436-04aed6ccb353"
-					(reference "R91")
+					(reference "R94")
 					(unit 1)
 				)
 			)
@@ -13269,7 +13294,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "3acc03c4-acb5-46d7-a028-4264ced7e934")
-		(property "Reference" "#PWR0104"
+		(property "Reference" "#PWR0127"
 			(at 140.97 218.44 0)
 			(hide yes)
 			(show_name no)
@@ -13329,11 +13354,11 @@
 		(instances
 			(project "FHV_Edge-Device"
 				(path "/efec7ceb-b2c0-4f41-8d87-95c015c24e8d/4e88bd38-7d9f-43d6-86ad-a6b8fae615bd"
-					(reference "#PWR0104")
+					(reference "#PWR0127")
 					(unit 1)
 				)
 				(path "/efec7ceb-b2c0-4f41-8d87-95c015c24e8d/aa758285-b307-4533-8436-04aed6ccb353"
-					(reference "#PWR0140")
+					(reference "#PWR0175")
 					(unit 1)
 				)
 			)
@@ -13351,7 +13376,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "3b9435c4-af7e-4862-80df-880466a4982c")
-		(property "Reference" "R73"
+		(property "Reference" "R76"
 			(at 147.574 143.51 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -13413,11 +13438,11 @@
 		(instances
 			(project "FHV_Edge-Device"
 				(path "/efec7ceb-b2c0-4f41-8d87-95c015c24e8d/4e88bd38-7d9f-43d6-86ad-a6b8fae615bd"
-					(reference "R73")
+					(reference "R76")
 					(unit 1)
 				)
 				(path "/efec7ceb-b2c0-4f41-8d87-95c015c24e8d/aa758285-b307-4533-8436-04aed6ccb353"
-					(reference "R101")
+					(reference "R106")
 					(unit 1)
 				)
 			)
@@ -13436,7 +13461,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "3be312f4-1e82-48fd-ac0d-fc745a4662e1")
-		(property "Reference" "R87"
+		(property "Reference" "R90"
 			(at 344.17 179.07 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -13498,11 +13523,11 @@
 		(instances
 			(project "FHV_Edge-Device"
 				(path "/efec7ceb-b2c0-4f41-8d87-95c015c24e8d/4e88bd38-7d9f-43d6-86ad-a6b8fae615bd"
-					(reference "R87")
+					(reference "R90")
 					(unit 1)
 				)
 				(path "/efec7ceb-b2c0-4f41-8d87-95c015c24e8d/aa758285-b307-4533-8436-04aed6ccb353"
-					(reference "R115")
+					(reference "R120")
 					(unit 1)
 				)
 			)
@@ -13520,7 +13545,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "406c478e-598d-4d52-8942-c5b437e7f243")
-		(property "Reference" "C47"
+		(property "Reference" "C49"
 			(at 149.86 67.564 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -13584,11 +13609,11 @@
 		(instances
 			(project "FHV_Edge-Device"
 				(path "/efec7ceb-b2c0-4f41-8d87-95c015c24e8d/4e88bd38-7d9f-43d6-86ad-a6b8fae615bd"
-					(reference "C47")
+					(reference "C49")
 					(unit 1)
 				)
 				(path "/efec7ceb-b2c0-4f41-8d87-95c015c24e8d/aa758285-b307-4533-8436-04aed6ccb353"
-					(reference "C66")
+					(reference "C68")
 					(unit 1)
 				)
 			)
@@ -13606,7 +13631,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "434fa7cd-8ceb-4790-b0a2-d1a6194c4d39")
-		(property "Reference" "#FLG07"
+		(property "Reference" "#FLG010"
 			(at 33.02 76.835 0)
 			(hide yes)
 			(show_name no)
@@ -13666,11 +13691,11 @@
 		(instances
 			(project "FHV_Edge-Device"
 				(path "/efec7ceb-b2c0-4f41-8d87-95c015c24e8d/4e88bd38-7d9f-43d6-86ad-a6b8fae615bd"
-					(reference "#FLG07")
+					(reference "#FLG010")
 					(unit 1)
 				)
 				(path "/efec7ceb-b2c0-4f41-8d87-95c015c24e8d/aa758285-b307-4533-8436-04aed6ccb353"
-					(reference "#FLG08")
+					(reference "#FLG014")
 					(unit 1)
 				)
 			)
@@ -13687,7 +13712,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "4400d7ed-0433-468a-99a7-e7e78c82a879")
-		(property "Reference" "#PWR0185"
+		(property "Reference" "#PWR0120"
 			(at 129.54 72.39 0)
 			(hide yes)
 			(show_name no)
@@ -13747,11 +13772,11 @@
 		(instances
 			(project "FHV_Edge-Device"
 				(path "/efec7ceb-b2c0-4f41-8d87-95c015c24e8d/4e88bd38-7d9f-43d6-86ad-a6b8fae615bd"
-					(reference "#PWR0185")
+					(reference "#PWR0120")
 					(unit 1)
 				)
 				(path "/efec7ceb-b2c0-4f41-8d87-95c015c24e8d/aa758285-b307-4533-8436-04aed6ccb353"
-					(reference "#PWR0189")
+					(reference "#PWR0168")
 					(unit 1)
 				)
 			)
@@ -13770,7 +13795,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "450f8e3f-2f44-4749-97ce-6500aacf3b65")
-		(property "Reference" "C51"
+		(property "Reference" "C53"
 			(at 172.72 102.8699 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -13834,11 +13859,11 @@
 		(instances
 			(project "FHV_Edge-Device"
 				(path "/efec7ceb-b2c0-4f41-8d87-95c015c24e8d/4e88bd38-7d9f-43d6-86ad-a6b8fae615bd"
-					(reference "C51")
+					(reference "C53")
 					(unit 1)
 				)
 				(path "/efec7ceb-b2c0-4f41-8d87-95c015c24e8d/aa758285-b307-4533-8436-04aed6ccb353"
-					(reference "C70")
+					(reference "C72")
 					(unit 1)
 				)
 			)
@@ -13857,7 +13882,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "463d7f9b-a2a3-423d-92f0-d36bf62a14b2")
-		(property "Reference" "C52"
+		(property "Reference" "C54"
 			(at 213.36 90.1699 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -13921,11 +13946,11 @@
 		(instances
 			(project "FHV_Edge-Device"
 				(path "/efec7ceb-b2c0-4f41-8d87-95c015c24e8d/4e88bd38-7d9f-43d6-86ad-a6b8fae615bd"
-					(reference "C52")
+					(reference "C54")
 					(unit 1)
 				)
 				(path "/efec7ceb-b2c0-4f41-8d87-95c015c24e8d/aa758285-b307-4533-8436-04aed6ccb353"
-					(reference "C71")
+					(reference "C73")
 					(unit 1)
 				)
 			)
@@ -13944,7 +13969,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "46ef33d1-df4b-4a0d-80d8-e4255e2e0db0")
-		(property "Reference" "R82"
+		(property "Reference" "R85"
 			(at 283.21 52.07 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -14006,11 +14031,11 @@
 		(instances
 			(project "FHV_Edge-Device"
 				(path "/efec7ceb-b2c0-4f41-8d87-95c015c24e8d/4e88bd38-7d9f-43d6-86ad-a6b8fae615bd"
-					(reference "R82")
+					(reference "R85")
 					(unit 1)
 				)
 				(path "/efec7ceb-b2c0-4f41-8d87-95c015c24e8d/aa758285-b307-4533-8436-04aed6ccb353"
-					(reference "R110")
+					(reference "R115")
 					(unit 1)
 				)
 			)
@@ -14027,7 +14052,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "46f8ab21-563d-4cab-8bf4-2c1cacaec90e")
-		(property "Reference" "#PWR0183"
+		(property "Reference" "#PWR0119"
 			(at 129.54 60.96 0)
 			(hide yes)
 			(show_name no)
@@ -14087,11 +14112,11 @@
 		(instances
 			(project "FHV_Edge-Device"
 				(path "/efec7ceb-b2c0-4f41-8d87-95c015c24e8d/4e88bd38-7d9f-43d6-86ad-a6b8fae615bd"
-					(reference "#PWR0183")
+					(reference "#PWR0119")
 					(unit 1)
 				)
 				(path "/efec7ceb-b2c0-4f41-8d87-95c015c24e8d/aa758285-b307-4533-8436-04aed6ccb353"
-					(reference "#PWR0187")
+					(reference "#PWR0167")
 					(unit 1)
 				)
 			)
@@ -14108,7 +14133,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "47e9214d-2460-4c32-b12d-663a8f4bcbd6")
-		(property "Reference" "D24"
+		(property "Reference" "D20"
 			(at 126.238 209.042 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -14173,11 +14198,11 @@
 		(instances
 			(project "FHV_Edge-Device"
 				(path "/efec7ceb-b2c0-4f41-8d87-95c015c24e8d/4e88bd38-7d9f-43d6-86ad-a6b8fae615bd"
-					(reference "D24")
+					(reference "D20")
 					(unit 1)
 				)
 				(path "/efec7ceb-b2c0-4f41-8d87-95c015c24e8d/aa758285-b307-4533-8436-04aed6ccb353"
-					(reference "D25")
+					(reference "D26")
 					(unit 1)
 				)
 			)
@@ -14196,7 +14221,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "484d5a43-b1c4-4e97-be83-3a55cf7e6413")
-		(property "Reference" "#PWR0125"
+		(property "Reference" "#PWR0147"
 			(at 389.89 173.99 0)
 			(hide yes)
 			(show_name no)
@@ -14256,11 +14281,11 @@
 		(instances
 			(project "FHV_Edge-Device"
 				(path "/efec7ceb-b2c0-4f41-8d87-95c015c24e8d/4e88bd38-7d9f-43d6-86ad-a6b8fae615bd"
-					(reference "#PWR0125")
+					(reference "#PWR0147")
 					(unit 1)
 				)
 				(path "/efec7ceb-b2c0-4f41-8d87-95c015c24e8d/aa758285-b307-4533-8436-04aed6ccb353"
-					(reference "#PWR0161")
+					(reference "#PWR0195")
 					(unit 1)
 				)
 			)
@@ -14276,10 +14301,9 @@
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp no)
-		(fields_autoplaced yes)
 		(uuid "485ca11a-f6d9-4c8c-bb7d-75bc087ae8a2")
 		(property "Reference" "J21"
-			(at 24.13 181.61 0)
+			(at 20.574 183.388 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -14289,7 +14313,7 @@
 			)
 		)
 		(property "Value" "USB_A"
-			(at 24.13 184.15 0)
+			(at 21.844 185.42 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -14438,7 +14462,7 @@
 					(unit 1)
 				)
 				(path "/efec7ceb-b2c0-4f41-8d87-95c015c24e8d/aa758285-b307-4533-8436-04aed6ccb353"
-					(reference "R95")
+					(reference "R97")
 					(unit 1)
 				)
 			)
@@ -14455,7 +14479,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "51b28622-0060-4284-aaec-43f22adb355a")
-		(property "Reference" "#PWR0182"
+		(property "Reference" "#PWR0113"
 			(at 114.3 66.04 0)
 			(hide yes)
 			(show_name no)
@@ -14515,11 +14539,11 @@
 		(instances
 			(project "FHV_Edge-Device"
 				(path "/efec7ceb-b2c0-4f41-8d87-95c015c24e8d/4e88bd38-7d9f-43d6-86ad-a6b8fae615bd"
-					(reference "#PWR0182")
+					(reference "#PWR0113")
 					(unit 1)
 				)
 				(path "/efec7ceb-b2c0-4f41-8d87-95c015c24e8d/aa758285-b307-4533-8436-04aed6ccb353"
-					(reference "#PWR0186")
+					(reference "#PWR0161")
 					(unit 1)
 				)
 			)
@@ -14697,7 +14721,7 @@
 					(unit 1)
 				)
 				(path "/efec7ceb-b2c0-4f41-8d87-95c015c24e8d/aa758285-b307-4533-8436-04aed6ccb353"
-					(reference "D23")
+					(reference "D28")
 					(unit 1)
 				)
 			)
@@ -14714,7 +14738,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "5a89be26-309f-4108-b865-d911043c7db9")
-		(property "Reference" "D16"
+		(property "Reference" "D17"
 			(at 118.618 54.102 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -14779,11 +14803,11 @@
 		(instances
 			(project "FHV_Edge-Device"
 				(path "/efec7ceb-b2c0-4f41-8d87-95c015c24e8d/4e88bd38-7d9f-43d6-86ad-a6b8fae615bd"
-					(reference "D16")
+					(reference "D17")
 					(unit 1)
 				)
 				(path "/efec7ceb-b2c0-4f41-8d87-95c015c24e8d/aa758285-b307-4533-8436-04aed6ccb353"
-					(reference "D18")
+					(reference "D23")
 					(unit 1)
 				)
 			)
@@ -14802,7 +14826,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "5af4f4de-424f-4801-834f-4af4cee73263")
-		(property "Reference" "#PWR0109"
+		(property "Reference" "#PWR0131"
 			(at 157.48 245.11 0)
 			(hide yes)
 			(show_name no)
@@ -14862,11 +14886,11 @@
 		(instances
 			(project "FHV_Edge-Device"
 				(path "/efec7ceb-b2c0-4f41-8d87-95c015c24e8d/4e88bd38-7d9f-43d6-86ad-a6b8fae615bd"
-					(reference "#PWR0109")
+					(reference "#PWR0131")
 					(unit 1)
 				)
 				(path "/efec7ceb-b2c0-4f41-8d87-95c015c24e8d/aa758285-b307-4533-8436-04aed6ccb353"
-					(reference "#PWR0145")
+					(reference "#PWR0179")
 					(unit 1)
 				)
 			)
@@ -14885,7 +14909,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "5b8f38f1-bf95-4558-b97f-62e203a33994")
-		(property "Reference" "#PWR0127"
+		(property "Reference" "#PWR0149"
 			(at 391.16 50.8 0)
 			(hide yes)
 			(show_name no)
@@ -14945,11 +14969,11 @@
 		(instances
 			(project "FHV_Edge-Device"
 				(path "/efec7ceb-b2c0-4f41-8d87-95c015c24e8d/4e88bd38-7d9f-43d6-86ad-a6b8fae615bd"
-					(reference "#PWR0127")
+					(reference "#PWR0149")
 					(unit 1)
 				)
 				(path "/efec7ceb-b2c0-4f41-8d87-95c015c24e8d/aa758285-b307-4533-8436-04aed6ccb353"
-					(reference "#PWR0163")
+					(reference "#PWR0197")
 					(unit 1)
 				)
 			)
@@ -14967,7 +14991,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "5cb240cb-1f3e-4432-9f2a-391db66aeac3")
-		(property "Reference" "#PWR097"
+		(property "Reference" "#PWR0107"
 			(at 92.71 175.26 0)
 			(hide yes)
 			(show_name no)
@@ -15027,11 +15051,11 @@
 		(instances
 			(project "FHV_Edge-Device"
 				(path "/efec7ceb-b2c0-4f41-8d87-95c015c24e8d/4e88bd38-7d9f-43d6-86ad-a6b8fae615bd"
-					(reference "#PWR097")
+					(reference "#PWR0107")
 					(unit 1)
 				)
 				(path "/efec7ceb-b2c0-4f41-8d87-95c015c24e8d/aa758285-b307-4533-8436-04aed6ccb353"
-					(reference "#PWR0133")
+					(reference "#PWR0155")
 					(unit 1)
 				)
 			)
@@ -15050,7 +15074,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "5e3b5f0b-317e-4195-b445-b187e4f99b9c")
-		(property "Reference" "#PWR0112"
+		(property "Reference" "#PWR0134"
 			(at 177.8 217.17 0)
 			(hide yes)
 			(show_name no)
@@ -15110,11 +15134,11 @@
 		(instances
 			(project "FHV_Edge-Device"
 				(path "/efec7ceb-b2c0-4f41-8d87-95c015c24e8d/4e88bd38-7d9f-43d6-86ad-a6b8fae615bd"
-					(reference "#PWR0112")
+					(reference "#PWR0134")
 					(unit 1)
 				)
 				(path "/efec7ceb-b2c0-4f41-8d87-95c015c24e8d/aa758285-b307-4533-8436-04aed6ccb353"
-					(reference "#PWR0148")
+					(reference "#PWR0182")
 					(unit 1)
 				)
 			)
@@ -15132,7 +15156,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "5fb28033-8a8f-43f1-97e9-303da24111bc")
-		(property "Reference" "#PWR099"
+		(property "Reference" "#PWR0109"
 			(at 95.25 52.07 0)
 			(hide yes)
 			(show_name no)
@@ -15192,11 +15216,11 @@
 		(instances
 			(project "FHV_Edge-Device"
 				(path "/efec7ceb-b2c0-4f41-8d87-95c015c24e8d/4e88bd38-7d9f-43d6-86ad-a6b8fae615bd"
-					(reference "#PWR099")
+					(reference "#PWR0109")
 					(unit 1)
 				)
 				(path "/efec7ceb-b2c0-4f41-8d87-95c015c24e8d/aa758285-b307-4533-8436-04aed6ccb353"
-					(reference "#PWR0135")
+					(reference "#PWR0157")
 					(unit 1)
 				)
 			)
@@ -15215,7 +15239,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "5fec0a2d-c43f-4485-a29c-4b76cfa1f066")
-		(property "Reference" "#PWR0111"
+		(property "Reference" "#PWR0133"
 			(at 170.18 87.63 0)
 			(hide yes)
 			(show_name no)
@@ -15275,11 +15299,11 @@
 		(instances
 			(project "FHV_Edge-Device"
 				(path "/efec7ceb-b2c0-4f41-8d87-95c015c24e8d/4e88bd38-7d9f-43d6-86ad-a6b8fae615bd"
-					(reference "#PWR0111")
+					(reference "#PWR0133")
 					(unit 1)
 				)
 				(path "/efec7ceb-b2c0-4f41-8d87-95c015c24e8d/aa758285-b307-4533-8436-04aed6ccb353"
-					(reference "#PWR0147")
+					(reference "#PWR0181")
 					(unit 1)
 				)
 			)
@@ -15298,7 +15322,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "61dd0cae-9540-423b-a38c-db8e3ba481cb")
-		(property "Reference" "R61"
+		(property "Reference" "R62"
 			(at 95.25 179.0699 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -15362,11 +15386,11 @@
 		(instances
 			(project "FHV_Edge-Device"
 				(path "/efec7ceb-b2c0-4f41-8d87-95c015c24e8d/4e88bd38-7d9f-43d6-86ad-a6b8fae615bd"
-					(reference "R61")
+					(reference "R62")
 					(unit 1)
 				)
 				(path "/efec7ceb-b2c0-4f41-8d87-95c015c24e8d/aa758285-b307-4533-8436-04aed6ccb353"
-					(reference "R89")
+					(reference "R92")
 					(unit 1)
 				)
 			)
@@ -15385,7 +15409,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "6668fcc0-5977-44ae-8557-d84025c45c53")
-		(property "Reference" "C48"
+		(property "Reference" "C50"
 			(at 153.67 204.4699 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -15449,11 +15473,11 @@
 		(instances
 			(project "FHV_Edge-Device"
 				(path "/efec7ceb-b2c0-4f41-8d87-95c015c24e8d/4e88bd38-7d9f-43d6-86ad-a6b8fae615bd"
-					(reference "C48")
+					(reference "C50")
 					(unit 1)
 				)
 				(path "/efec7ceb-b2c0-4f41-8d87-95c015c24e8d/aa758285-b307-4533-8436-04aed6ccb353"
-					(reference "C67")
+					(reference "C69")
 					(unit 1)
 				)
 			)
@@ -15576,7 +15600,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "68a460ab-4f0f-4b20-9d69-7088e6614dbf")
-		(property "Reference" "C61"
+		(property "Reference" "C63"
 			(at 383.54 60.9599 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -15640,11 +15664,11 @@
 		(instances
 			(project "FHV_Edge-Device"
 				(path "/efec7ceb-b2c0-4f41-8d87-95c015c24e8d/4e88bd38-7d9f-43d6-86ad-a6b8fae615bd"
-					(reference "C61")
+					(reference "C63")
 					(unit 1)
 				)
 				(path "/efec7ceb-b2c0-4f41-8d87-95c015c24e8d/aa758285-b307-4533-8436-04aed6ccb353"
-					(reference "C80")
+					(reference "C82")
 					(unit 1)
 				)
 			)
@@ -15663,7 +15687,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "6a44bee5-8a53-4742-83ee-1606fc024077")
-		(property "Reference" "R80"
+		(property "Reference" "R83"
 			(at 270.51 64.7699 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -15727,11 +15751,11 @@
 		(instances
 			(project "FHV_Edge-Device"
 				(path "/efec7ceb-b2c0-4f41-8d87-95c015c24e8d/4e88bd38-7d9f-43d6-86ad-a6b8fae615bd"
-					(reference "R80")
+					(reference "R83")
 					(unit 1)
 				)
 				(path "/efec7ceb-b2c0-4f41-8d87-95c015c24e8d/aa758285-b307-4533-8436-04aed6ccb353"
-					(reference "R108")
+					(reference "R113")
 					(unit 1)
 				)
 			)
@@ -15927,7 +15951,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "706091c6-853f-4038-9af1-0cbff345f67c")
-		(property "Reference" "#PWR093"
+		(property "Reference" "#PWR0103"
 			(at 20.32 90.17 0)
 			(hide yes)
 			(show_name no)
@@ -15987,11 +16011,11 @@
 		(instances
 			(project "FHV_Edge-Device"
 				(path "/efec7ceb-b2c0-4f41-8d87-95c015c24e8d/4e88bd38-7d9f-43d6-86ad-a6b8fae615bd"
-					(reference "#PWR093")
+					(reference "#PWR0103")
 					(unit 1)
 				)
 				(path "/efec7ceb-b2c0-4f41-8d87-95c015c24e8d/aa758285-b307-4533-8436-04aed6ccb353"
-					(reference "#PWR0129")
+					(reference "#PWR0151")
 					(unit 1)
 				)
 			)
@@ -16194,7 +16218,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "776298f8-4b89-4c73-add6-dd0cfac9948c")
-		(property "Reference" "#PWR0122"
+		(property "Reference" "#PWR0144"
 			(at 306.07 203.2 0)
 			(hide yes)
 			(show_name no)
@@ -16254,11 +16278,11 @@
 		(instances
 			(project "FHV_Edge-Device"
 				(path "/efec7ceb-b2c0-4f41-8d87-95c015c24e8d/4e88bd38-7d9f-43d6-86ad-a6b8fae615bd"
-					(reference "#PWR0122")
+					(reference "#PWR0144")
 					(unit 1)
 				)
 				(path "/efec7ceb-b2c0-4f41-8d87-95c015c24e8d/aa758285-b307-4533-8436-04aed6ccb353"
-					(reference "#PWR0158")
+					(reference "#PWR0192")
 					(unit 1)
 				)
 			)
@@ -16274,9 +16298,8 @@
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp no)
-		(fields_autoplaced yes)
 		(uuid "7e10c6f8-749c-4aa1-b0cf-daae15954173")
-		(property "Reference" "#FLG013"
+		(property "Reference" "#FLG09"
 			(at 33.02 60.325 0)
 			(hide yes)
 			(show_name no)
@@ -16288,7 +16311,7 @@
 			)
 		)
 		(property "Value" "PWR_FLAG"
-			(at 33.02 57.15 0)
+			(at 33.528 57.912 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -16336,11 +16359,11 @@
 		(instances
 			(project "FHV_Edge-Device"
 				(path "/efec7ceb-b2c0-4f41-8d87-95c015c24e8d/4e88bd38-7d9f-43d6-86ad-a6b8fae615bd"
-					(reference "#FLG013")
+					(reference "#FLG09")
 					(unit 1)
 				)
 				(path "/efec7ceb-b2c0-4f41-8d87-95c015c24e8d/aa758285-b307-4533-8436-04aed6ccb353"
-					(reference "#FLG014")
+					(reference "#FLG013")
 					(unit 1)
 				)
 			)
@@ -16369,7 +16392,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "AD8237_IN+"
+		(property "Value" "AD8237_IN-"
 			(at 162.56 197.3579 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -16441,7 +16464,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "84508617-5c99-4a67-b54c-8dd88fb9afc4")
-		(property "Reference" "#PWR0115"
+		(property "Reference" "#PWR0137"
 			(at 210.82 214.63 0)
 			(hide yes)
 			(show_name no)
@@ -16501,11 +16524,11 @@
 		(instances
 			(project "FHV_Edge-Device"
 				(path "/efec7ceb-b2c0-4f41-8d87-95c015c24e8d/4e88bd38-7d9f-43d6-86ad-a6b8fae615bd"
-					(reference "#PWR0115")
+					(reference "#PWR0137")
 					(unit 1)
 				)
 				(path "/efec7ceb-b2c0-4f41-8d87-95c015c24e8d/aa758285-b307-4533-8436-04aed6ccb353"
-					(reference "#PWR0151")
+					(reference "#PWR0185")
 					(unit 1)
 				)
 			)
@@ -16524,7 +16547,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "85e03c80-a2f8-4aaa-8d10-d11cec7ce762")
-		(property "Reference" "R60"
+		(property "Reference" "R61"
 			(at 90.17 54.6099 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -16588,11 +16611,11 @@
 		(instances
 			(project "FHV_Edge-Device"
 				(path "/efec7ceb-b2c0-4f41-8d87-95c015c24e8d/4e88bd38-7d9f-43d6-86ad-a6b8fae615bd"
-					(reference "R60")
+					(reference "R61")
 					(unit 1)
 				)
 				(path "/efec7ceb-b2c0-4f41-8d87-95c015c24e8d/aa758285-b307-4533-8436-04aed6ccb353"
-					(reference "R88")
+					(reference "R91")
 					(unit 1)
 				)
 			)
@@ -16609,7 +16632,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "86fd1476-0983-45bc-b3f9-570da8e18e3e")
-		(property "Reference" "#PWR0184"
+		(property "Reference" "#PWR0114"
 			(at 114.3 77.47 0)
 			(hide yes)
 			(show_name no)
@@ -16669,11 +16692,11 @@
 		(instances
 			(project "FHV_Edge-Device"
 				(path "/efec7ceb-b2c0-4f41-8d87-95c015c24e8d/4e88bd38-7d9f-43d6-86ad-a6b8fae615bd"
-					(reference "#PWR0184")
+					(reference "#PWR0114")
 					(unit 1)
 				)
 				(path "/efec7ceb-b2c0-4f41-8d87-95c015c24e8d/aa758285-b307-4533-8436-04aed6ccb353"
-					(reference "#PWR0188")
+					(reference "#PWR0162")
 					(unit 1)
 				)
 			)
@@ -16692,7 +16715,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "88d69dea-2f97-480d-af76-6d6bea4b2d15")
-		(property "Reference" "#PWR0105"
+		(property "Reference" "#PWR0128"
 			(at 143.51 92.71 0)
 			(hide yes)
 			(show_name no)
@@ -16752,11 +16775,11 @@
 		(instances
 			(project "FHV_Edge-Device"
 				(path "/efec7ceb-b2c0-4f41-8d87-95c015c24e8d/4e88bd38-7d9f-43d6-86ad-a6b8fae615bd"
-					(reference "#PWR0105")
+					(reference "#PWR0128")
 					(unit 1)
 				)
 				(path "/efec7ceb-b2c0-4f41-8d87-95c015c24e8d/aa758285-b307-4533-8436-04aed6ccb353"
-					(reference "#PWR0141")
+					(reference "#PWR0176")
 					(unit 1)
 				)
 			)
@@ -16773,7 +16796,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "8a3a467f-506f-4942-ab06-2c081c2b526c")
-		(property "Reference" "#PWR0198"
+		(property "Reference" "#PWR0116"
 			(at 121.92 220.98 0)
 			(hide yes)
 			(show_name no)
@@ -16833,11 +16856,11 @@
 		(instances
 			(project "FHV_Edge-Device"
 				(path "/efec7ceb-b2c0-4f41-8d87-95c015c24e8d/4e88bd38-7d9f-43d6-86ad-a6b8fae615bd"
-					(reference "#PWR0198")
+					(reference "#PWR0116")
 					(unit 1)
 				)
 				(path "/efec7ceb-b2c0-4f41-8d87-95c015c24e8d/aa758285-b307-4533-8436-04aed6ccb353"
-					(reference "#PWR0200")
+					(reference "#PWR0164")
 					(unit 1)
 				)
 			)
@@ -16856,7 +16879,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "8bc81110-d3fd-4405-a290-16195da4d6ad")
-		(property "Reference" "#PWR0114"
+		(property "Reference" "#PWR0136"
 			(at 209.55 104.14 0)
 			(hide yes)
 			(show_name no)
@@ -16916,11 +16939,11 @@
 		(instances
 			(project "FHV_Edge-Device"
 				(path "/efec7ceb-b2c0-4f41-8d87-95c015c24e8d/4e88bd38-7d9f-43d6-86ad-a6b8fae615bd"
-					(reference "#PWR0114")
+					(reference "#PWR0136")
 					(unit 1)
 				)
 				(path "/efec7ceb-b2c0-4f41-8d87-95c015c24e8d/aa758285-b307-4533-8436-04aed6ccb353"
-					(reference "#PWR0150")
+					(reference "#PWR0184")
 					(unit 1)
 				)
 			)
@@ -16939,7 +16962,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "8d8ce18c-280c-4b17-9f02-d371836db42c")
-		(property "Reference" "#PWR0110"
+		(property "Reference" "#PWR0132"
 			(at 168.91 120.65 0)
 			(hide yes)
 			(show_name no)
@@ -16999,11 +17022,11 @@
 		(instances
 			(project "FHV_Edge-Device"
 				(path "/efec7ceb-b2c0-4f41-8d87-95c015c24e8d/4e88bd38-7d9f-43d6-86ad-a6b8fae615bd"
-					(reference "#PWR0110")
+					(reference "#PWR0132")
 					(unit 1)
 				)
 				(path "/efec7ceb-b2c0-4f41-8d87-95c015c24e8d/aa758285-b307-4533-8436-04aed6ccb353"
-					(reference "#PWR0146")
+					(reference "#PWR0180")
 					(unit 1)
 				)
 			)
@@ -17020,7 +17043,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "8dda69cb-101f-4e25-b770-b07fea0f6cd9")
-		(property "Reference" "D17"
+		(property "Reference" "D18"
 			(at 118.872 65.024 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -17085,11 +17108,11 @@
 		(instances
 			(project "FHV_Edge-Device"
 				(path "/efec7ceb-b2c0-4f41-8d87-95c015c24e8d/4e88bd38-7d9f-43d6-86ad-a6b8fae615bd"
-					(reference "D17")
+					(reference "D18")
 					(unit 1)
 				)
 				(path "/efec7ceb-b2c0-4f41-8d87-95c015c24e8d/aa758285-b307-4533-8436-04aed6ccb353"
-					(reference "D19")
+					(reference "D24")
 					(unit 1)
 				)
 			)
@@ -17108,7 +17131,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "90016a6a-1dd0-43a8-8d85-0b819b819d0a")
-		(property "Reference" "C59"
+		(property "Reference" "C61"
 			(at 353.06 64.7699 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -17172,11 +17195,11 @@
 		(instances
 			(project "FHV_Edge-Device"
 				(path "/efec7ceb-b2c0-4f41-8d87-95c015c24e8d/4e88bd38-7d9f-43d6-86ad-a6b8fae615bd"
-					(reference "C59")
+					(reference "C61")
 					(unit 1)
 				)
 				(path "/efec7ceb-b2c0-4f41-8d87-95c015c24e8d/aa758285-b307-4533-8436-04aed6ccb353"
-					(reference "C78")
+					(reference "C80")
 					(unit 1)
 				)
 			)
@@ -17194,7 +17217,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "908a98be-f416-4438-bf7e-9fc535c84d10")
-		(property "Reference" "#PWR0101"
+		(property "Reference" "#PWR0111"
 			(at 101.6 175.26 0)
 			(hide yes)
 			(show_name no)
@@ -17254,11 +17277,11 @@
 		(instances
 			(project "FHV_Edge-Device"
 				(path "/efec7ceb-b2c0-4f41-8d87-95c015c24e8d/4e88bd38-7d9f-43d6-86ad-a6b8fae615bd"
-					(reference "#PWR0101")
+					(reference "#PWR0111")
 					(unit 1)
 				)
 				(path "/efec7ceb-b2c0-4f41-8d87-95c015c24e8d/aa758285-b307-4533-8436-04aed6ccb353"
-					(reference "#PWR0137")
+					(reference "#PWR0159")
 					(unit 1)
 				)
 			)
@@ -17277,7 +17300,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "914a39d2-da68-49d0-905e-08bce69bdfa8")
-		(property "Reference" "R74"
+		(property "Reference" "R77"
 			(at 218.44 59.6899 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -17341,11 +17364,11 @@
 		(instances
 			(project "FHV_Edge-Device"
 				(path "/efec7ceb-b2c0-4f41-8d87-95c015c24e8d/4e88bd38-7d9f-43d6-86ad-a6b8fae615bd"
-					(reference "R74")
+					(reference "R77")
 					(unit 1)
 				)
 				(path "/efec7ceb-b2c0-4f41-8d87-95c015c24e8d/aa758285-b307-4533-8436-04aed6ccb353"
-					(reference "R102")
+					(reference "R107")
 					(unit 1)
 				)
 			)
@@ -17363,7 +17386,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "973d06bf-f011-4486-aaf3-cf45a427af84")
-		(property "Reference" "C45"
+		(property "Reference" "C47"
 			(at 143.764 204.47 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -17427,11 +17450,11 @@
 		(instances
 			(project "FHV_Edge-Device"
 				(path "/efec7ceb-b2c0-4f41-8d87-95c015c24e8d/4e88bd38-7d9f-43d6-86ad-a6b8fae615bd"
-					(reference "C45")
+					(reference "C47")
 					(unit 1)
 				)
 				(path "/efec7ceb-b2c0-4f41-8d87-95c015c24e8d/aa758285-b307-4533-8436-04aed6ccb353"
-					(reference "C64")
+					(reference "C66")
 					(unit 1)
 				)
 			)
@@ -17449,7 +17472,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "9a1a2ccf-86c5-43ca-9a89-102f386756ab")
-		(property "Reference" "C46"
+		(property "Reference" "C48"
 			(at 146.304 80.264 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -17513,11 +17536,11 @@
 		(instances
 			(project "FHV_Edge-Device"
 				(path "/efec7ceb-b2c0-4f41-8d87-95c015c24e8d/4e88bd38-7d9f-43d6-86ad-a6b8fae615bd"
-					(reference "C46")
+					(reference "C48")
 					(unit 1)
 				)
 				(path "/efec7ceb-b2c0-4f41-8d87-95c015c24e8d/aa758285-b307-4533-8436-04aed6ccb353"
-					(reference "C65")
+					(reference "C67")
 					(unit 1)
 				)
 			)
@@ -17601,7 +17624,7 @@
 					(unit 1)
 				)
 				(path "/efec7ceb-b2c0-4f41-8d87-95c015c24e8d/aa758285-b307-4533-8436-04aed6ccb353"
-					(reference "R96")
+					(reference "R98")
 					(unit 1)
 				)
 			)
@@ -17619,7 +17642,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "9b91f871-391d-4661-80ba-0c82d9f20951")
-		(property "Reference" "#PWR0124"
+		(property "Reference" "#PWR0146"
 			(at 351.79 203.2 0)
 			(hide yes)
 			(show_name no)
@@ -17679,11 +17702,11 @@
 		(instances
 			(project "FHV_Edge-Device"
 				(path "/efec7ceb-b2c0-4f41-8d87-95c015c24e8d/4e88bd38-7d9f-43d6-86ad-a6b8fae615bd"
-					(reference "#PWR0124")
+					(reference "#PWR0146")
 					(unit 1)
 				)
 				(path "/efec7ceb-b2c0-4f41-8d87-95c015c24e8d/aa758285-b307-4533-8436-04aed6ccb353"
-					(reference "#PWR0160")
+					(reference "#PWR0194")
 					(unit 1)
 				)
 			)
@@ -17702,7 +17725,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "9d427b73-a89e-4552-bad6-ac678e77de84")
-		(property "Reference" "R86"
+		(property "Reference" "R89"
 			(at 341.63 54.61 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -17764,11 +17787,11 @@
 		(instances
 			(project "FHV_Edge-Device"
 				(path "/efec7ceb-b2c0-4f41-8d87-95c015c24e8d/4e88bd38-7d9f-43d6-86ad-a6b8fae615bd"
-					(reference "R86")
+					(reference "R89")
 					(unit 1)
 				)
 				(path "/efec7ceb-b2c0-4f41-8d87-95c015c24e8d/aa758285-b307-4533-8436-04aed6ccb353"
-					(reference "R114")
+					(reference "R119")
 					(unit 1)
 				)
 			)
@@ -17785,7 +17808,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "9e83fbfe-6a90-49ab-a2dc-1b3996d289b3")
-		(property "Reference" "#PWR0195"
+		(property "Reference" "#PWR0125"
 			(at 138.43 196.85 0)
 			(hide yes)
 			(show_name no)
@@ -17845,11 +17868,11 @@
 		(instances
 			(project "FHV_Edge-Device"
 				(path "/efec7ceb-b2c0-4f41-8d87-95c015c24e8d/4e88bd38-7d9f-43d6-86ad-a6b8fae615bd"
-					(reference "#PWR0195")
+					(reference "#PWR0125")
 					(unit 1)
 				)
 				(path "/efec7ceb-b2c0-4f41-8d87-95c015c24e8d/aa758285-b307-4533-8436-04aed6ccb353"
-					(reference "#PWR0197")
+					(reference "#PWR0173")
 					(unit 1)
 				)
 			)
@@ -17868,7 +17891,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "a034a2ac-84c6-4742-b5e2-e7692ea64ae5")
-		(property "Reference" "C50"
+		(property "Reference" "C52"
 			(at 161.29 227.3299 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -17932,11 +17955,11 @@
 		(instances
 			(project "FHV_Edge-Device"
 				(path "/efec7ceb-b2c0-4f41-8d87-95c015c24e8d/4e88bd38-7d9f-43d6-86ad-a6b8fae615bd"
-					(reference "C50")
+					(reference "C52")
 					(unit 1)
 				)
 				(path "/efec7ceb-b2c0-4f41-8d87-95c015c24e8d/aa758285-b307-4533-8436-04aed6ccb353"
-					(reference "C69")
+					(reference "C71")
 					(unit 1)
 				)
 			)
@@ -17955,7 +17978,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "a0d98819-7bde-41d9-8d57-cc58445163d5")
-		(property "Reference" "C55"
+		(property "Reference" "C57"
 			(at 307.34 62.2299 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -18019,11 +18042,11 @@
 		(instances
 			(project "FHV_Edge-Device"
 				(path "/efec7ceb-b2c0-4f41-8d87-95c015c24e8d/4e88bd38-7d9f-43d6-86ad-a6b8fae615bd"
-					(reference "C55")
+					(reference "C57")
 					(unit 1)
 				)
 				(path "/efec7ceb-b2c0-4f41-8d87-95c015c24e8d/aa758285-b307-4533-8436-04aed6ccb353"
-					(reference "C74")
+					(reference "C76")
 					(unit 1)
 				)
 			)
@@ -18110,7 +18133,7 @@
 					(unit 1)
 				)
 				(path "/efec7ceb-b2c0-4f41-8d87-95c015c24e8d/aa758285-b307-4533-8436-04aed6ccb353"
-					(reference "R93")
+					(reference "R95")
 					(unit 1)
 				)
 			)
@@ -18221,10 +18244,9 @@
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp no)
-		(fields_autoplaced yes)
 		(uuid "af2962a5-e9fc-41a1-89d8-a09c5e21034a")
 		(property "Reference" "J20"
-			(at 22.86 54.61 0)
+			(at 19.558 56.388 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -18234,7 +18256,7 @@
 			)
 		)
 		(property "Value" "USB_A"
-			(at 22.86 57.15 0)
+			(at 20.574 58.42 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -18317,7 +18339,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "b087b2fe-e952-414d-b954-b9a5668d5739")
-		(property "Reference" "C53"
+		(property "Reference" "C55"
 			(at 223.52 217.1699 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -18381,11 +18403,11 @@
 		(instances
 			(project "FHV_Edge-Device"
 				(path "/efec7ceb-b2c0-4f41-8d87-95c015c24e8d/4e88bd38-7d9f-43d6-86ad-a6b8fae615bd"
-					(reference "C53")
+					(reference "C55")
 					(unit 1)
 				)
 				(path "/efec7ceb-b2c0-4f41-8d87-95c015c24e8d/aa758285-b307-4533-8436-04aed6ccb353"
-					(reference "C72")
+					(reference "C74")
 					(unit 1)
 				)
 			)
@@ -18404,7 +18426,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "b20773fd-d8a5-48c6-92d3-04e8d2b61001")
-		(property "Reference" "#PWR0128"
+		(property "Reference" "#PWR0150"
 			(at 391.16 82.55 0)
 			(hide yes)
 			(show_name no)
@@ -18464,11 +18486,11 @@
 		(instances
 			(project "FHV_Edge-Device"
 				(path "/efec7ceb-b2c0-4f41-8d87-95c015c24e8d/4e88bd38-7d9f-43d6-86ad-a6b8fae615bd"
-					(reference "#PWR0128")
+					(reference "#PWR0150")
 					(unit 1)
 				)
 				(path "/efec7ceb-b2c0-4f41-8d87-95c015c24e8d/aa758285-b307-4533-8436-04aed6ccb353"
-					(reference "#PWR0164")
+					(reference "#PWR0198")
 					(unit 1)
 				)
 			)
@@ -18487,7 +18509,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "b7954d8b-6065-417b-9981-60bcd8401caf")
-		(property "Reference" "#PWR0100"
+		(property "Reference" "#PWR0110"
 			(at 95.25 93.98 0)
 			(hide yes)
 			(show_name no)
@@ -18547,11 +18569,11 @@
 		(instances
 			(project "FHV_Edge-Device"
 				(path "/efec7ceb-b2c0-4f41-8d87-95c015c24e8d/4e88bd38-7d9f-43d6-86ad-a6b8fae615bd"
-					(reference "#PWR0100")
+					(reference "#PWR0110")
 					(unit 1)
 				)
 				(path "/efec7ceb-b2c0-4f41-8d87-95c015c24e8d/aa758285-b307-4533-8436-04aed6ccb353"
-					(reference "#PWR0136")
+					(reference "#PWR0158")
 					(unit 1)
 				)
 			)
@@ -18569,7 +18591,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "b7a5d386-d23e-4b20-99aa-9d17681019f2")
-		(property "Reference" "R69"
+		(property "Reference" "R71"
 			(at 113.03 183.134 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -18631,11 +18653,11 @@
 		(instances
 			(project "FHV_Edge-Device"
 				(path "/efec7ceb-b2c0-4f41-8d87-95c015c24e8d/4e88bd38-7d9f-43d6-86ad-a6b8fae615bd"
-					(reference "R69")
+					(reference "R71")
 					(unit 1)
 				)
 				(path "/efec7ceb-b2c0-4f41-8d87-95c015c24e8d/aa758285-b307-4533-8436-04aed6ccb353"
-					(reference "R97")
+					(reference "R101")
 					(unit 1)
 				)
 			)
@@ -18654,7 +18676,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "b8629542-60b6-4ce0-80b4-edcb1ab6c6eb")
-		(property "Reference" "C62"
+		(property "Reference" "C64"
 			(at 383.54 184.1499 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -18718,11 +18740,11 @@
 		(instances
 			(project "FHV_Edge-Device"
 				(path "/efec7ceb-b2c0-4f41-8d87-95c015c24e8d/4e88bd38-7d9f-43d6-86ad-a6b8fae615bd"
-					(reference "C62")
+					(reference "C64")
 					(unit 1)
 				)
 				(path "/efec7ceb-b2c0-4f41-8d87-95c015c24e8d/aa758285-b307-4533-8436-04aed6ccb353"
-					(reference "C81")
+					(reference "C83")
 					(unit 1)
 				)
 			)
@@ -18740,7 +18762,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "ba8223bb-76ec-4850-a811-82d4e518d2c4")
-		(property "Reference" "#PWR0113"
+		(property "Reference" "#PWR0135"
 			(at 205.74 88.9 0)
 			(hide yes)
 			(show_name no)
@@ -18800,11 +18822,11 @@
 		(instances
 			(project "FHV_Edge-Device"
 				(path "/efec7ceb-b2c0-4f41-8d87-95c015c24e8d/4e88bd38-7d9f-43d6-86ad-a6b8fae615bd"
-					(reference "#PWR0113")
+					(reference "#PWR0135")
 					(unit 1)
 				)
 				(path "/efec7ceb-b2c0-4f41-8d87-95c015c24e8d/aa758285-b307-4533-8436-04aed6ccb353"
-					(reference "#PWR0149")
+					(reference "#PWR0183")
 					(unit 1)
 				)
 			)
@@ -18821,7 +18843,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "bc5642fd-a6e9-4d84-aa4b-4bc61a0dceb1")
-		(property "Reference" "D20"
+		(property "Reference" "D21"
 			(at 127.508 178.562 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -18886,11 +18908,11 @@
 		(instances
 			(project "FHV_Edge-Device"
 				(path "/efec7ceb-b2c0-4f41-8d87-95c015c24e8d/4e88bd38-7d9f-43d6-86ad-a6b8fae615bd"
-					(reference "D20")
+					(reference "D21")
 					(unit 1)
 				)
 				(path "/efec7ceb-b2c0-4f41-8d87-95c015c24e8d/aa758285-b307-4533-8436-04aed6ccb353"
-					(reference "D21")
+					(reference "D27")
 					(unit 1)
 				)
 			)
@@ -19179,7 +19201,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "c795dace-ff07-4570-a921-4444ef6c4429")
-		(property "Reference" "#PWR094"
+		(property "Reference" "#PWR0104"
 			(at 21.59 218.44 0)
 			(hide yes)
 			(show_name no)
@@ -19239,11 +19261,11 @@
 		(instances
 			(project "FHV_Edge-Device"
 				(path "/efec7ceb-b2c0-4f41-8d87-95c015c24e8d/4e88bd38-7d9f-43d6-86ad-a6b8fae615bd"
-					(reference "#PWR094")
+					(reference "#PWR0104")
 					(unit 1)
 				)
 				(path "/efec7ceb-b2c0-4f41-8d87-95c015c24e8d/aa758285-b307-4533-8436-04aed6ccb353"
-					(reference "#PWR0130")
+					(reference "#PWR0152")
 					(unit 1)
 				)
 			)
@@ -19260,7 +19282,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "c7a43b81-ca5e-4807-bf2f-0d86c08ff67f")
-		(property "Reference" "#PWR0199"
+		(property "Reference" "#PWR0123"
 			(at 137.16 215.9 0)
 			(hide yes)
 			(show_name no)
@@ -19320,11 +19342,11 @@
 		(instances
 			(project "FHV_Edge-Device"
 				(path "/efec7ceb-b2c0-4f41-8d87-95c015c24e8d/4e88bd38-7d9f-43d6-86ad-a6b8fae615bd"
-					(reference "#PWR0199")
+					(reference "#PWR0123")
 					(unit 1)
 				)
 				(path "/efec7ceb-b2c0-4f41-8d87-95c015c24e8d/aa758285-b307-4533-8436-04aed6ccb353"
-					(reference "#PWR0201")
+					(reference "#PWR0171")
 					(unit 1)
 				)
 			)
@@ -19343,7 +19365,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "c8dba876-55ed-4e82-91b2-607083780f19")
-		(property "Reference" "#PWR0116"
+		(property "Reference" "#PWR0138"
 			(at 215.9 82.55 0)
 			(hide yes)
 			(show_name no)
@@ -19403,11 +19425,11 @@
 		(instances
 			(project "FHV_Edge-Device"
 				(path "/efec7ceb-b2c0-4f41-8d87-95c015c24e8d/4e88bd38-7d9f-43d6-86ad-a6b8fae615bd"
-					(reference "#PWR0116")
+					(reference "#PWR0138")
 					(unit 1)
 				)
 				(path "/efec7ceb-b2c0-4f41-8d87-95c015c24e8d/aa758285-b307-4533-8436-04aed6ccb353"
-					(reference "#PWR0152")
+					(reference "#PWR0186")
 					(unit 1)
 				)
 			)
@@ -19425,7 +19447,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "ce80c117-97e1-49fc-89fc-8f22f0600022")
-		(property "Reference" "R72"
+		(property "Reference" "R75"
 			(at 134.874 251.46 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -19487,11 +19509,11 @@
 		(instances
 			(project "FHV_Edge-Device"
 				(path "/efec7ceb-b2c0-4f41-8d87-95c015c24e8d/4e88bd38-7d9f-43d6-86ad-a6b8fae615bd"
-					(reference "R72")
+					(reference "R75")
 					(unit 1)
 				)
 				(path "/efec7ceb-b2c0-4f41-8d87-95c015c24e8d/aa758285-b307-4533-8436-04aed6ccb353"
-					(reference "R100")
+					(reference "R105")
 					(unit 1)
 				)
 			)
@@ -19509,7 +19531,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "d000171b-afea-47e1-8427-6ed81fb057f9")
-		(property "Reference" "R116"
+		(property "Reference" "R73"
 			(at 113.03 213.614 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -19571,11 +19593,11 @@
 		(instances
 			(project "FHV_Edge-Device"
 				(path "/efec7ceb-b2c0-4f41-8d87-95c015c24e8d/4e88bd38-7d9f-43d6-86ad-a6b8fae615bd"
-					(reference "R116")
+					(reference "R73")
 					(unit 1)
 				)
 				(path "/efec7ceb-b2c0-4f41-8d87-95c015c24e8d/aa758285-b307-4533-8436-04aed6ccb353"
-					(reference "R117")
+					(reference "R103")
 					(unit 1)
 				)
 			)
@@ -19779,7 +19801,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "d714c4e7-d26e-4995-bfc7-4fd0ee091aeb")
-		(property "Reference" "C57"
+		(property "Reference" "C59"
 			(at 308.61 40.64 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -19841,11 +19863,11 @@
 		(instances
 			(project "FHV_Edge-Device"
 				(path "/efec7ceb-b2c0-4f41-8d87-95c015c24e8d/4e88bd38-7d9f-43d6-86ad-a6b8fae615bd"
-					(reference "C57")
+					(reference "C59")
 					(unit 1)
 				)
 				(path "/efec7ceb-b2c0-4f41-8d87-95c015c24e8d/aa758285-b307-4533-8436-04aed6ccb353"
-					(reference "C76")
+					(reference "C78")
 					(unit 1)
 				)
 			)
@@ -19967,7 +19989,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "d8c33818-f179-4d65-983b-927506cf5061")
-		(property "Reference" "#FLG010"
+		(property "Reference" "#FLG012"
 			(at 34.29 203.835 0)
 			(hide yes)
 			(show_name no)
@@ -20027,11 +20049,11 @@
 		(instances
 			(project "FHV_Edge-Device"
 				(path "/efec7ceb-b2c0-4f41-8d87-95c015c24e8d/4e88bd38-7d9f-43d6-86ad-a6b8fae615bd"
-					(reference "#FLG010")
+					(reference "#FLG012")
 					(unit 1)
 				)
 				(path "/efec7ceb-b2c0-4f41-8d87-95c015c24e8d/aa758285-b307-4533-8436-04aed6ccb353"
-					(reference "#FLG012")
+					(reference "#FLG016")
 					(unit 1)
 				)
 			)
@@ -20050,7 +20072,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "d90c0dfb-ccb9-4d54-9139-994133e2741b")
-		(property "Reference" "R62"
+		(property "Reference" "R63"
 			(at 97.79 54.6099 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -20114,11 +20136,11 @@
 		(instances
 			(project "FHV_Edge-Device"
 				(path "/efec7ceb-b2c0-4f41-8d87-95c015c24e8d/4e88bd38-7d9f-43d6-86ad-a6b8fae615bd"
-					(reference "R62")
+					(reference "R63")
 					(unit 1)
 				)
 				(path "/efec7ceb-b2c0-4f41-8d87-95c015c24e8d/aa758285-b307-4533-8436-04aed6ccb353"
-					(reference "R90")
+					(reference "R93")
 					(unit 1)
 				)
 			)
@@ -20204,7 +20226,7 @@
 					(unit 1)
 				)
 				(path "/efec7ceb-b2c0-4f41-8d87-95c015c24e8d/aa758285-b307-4533-8436-04aed6ccb353"
-					(reference "R94")
+					(reference "R96")
 					(unit 1)
 				)
 			)
@@ -20223,7 +20245,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "de508d32-9753-485c-aeb1-3d1abb3c7cb9")
-		(property "Reference" "R77"
+		(property "Reference" "R80"
 			(at 226.06 191.7699 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -20287,11 +20309,11 @@
 		(instances
 			(project "FHV_Edge-Device"
 				(path "/efec7ceb-b2c0-4f41-8d87-95c015c24e8d/4e88bd38-7d9f-43d6-86ad-a6b8fae615bd"
-					(reference "R77")
+					(reference "R80")
 					(unit 1)
 				)
 				(path "/efec7ceb-b2c0-4f41-8d87-95c015c24e8d/aa758285-b307-4533-8436-04aed6ccb353"
-					(reference "R105")
+					(reference "R110")
 					(unit 1)
 				)
 			)
@@ -20310,7 +20332,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "deb88cc5-4d57-4b70-a977-e4fb3dc0c251")
-		(property "Reference" "R85"
+		(property "Reference" "R88"
 			(at 299.72 176.53 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -20372,11 +20394,11 @@
 		(instances
 			(project "FHV_Edge-Device"
 				(path "/efec7ceb-b2c0-4f41-8d87-95c015c24e8d/4e88bd38-7d9f-43d6-86ad-a6b8fae615bd"
-					(reference "R85")
+					(reference "R88")
 					(unit 1)
 				)
 				(path "/efec7ceb-b2c0-4f41-8d87-95c015c24e8d/aa758285-b307-4533-8436-04aed6ccb353"
-					(reference "R113")
+					(reference "R118")
 					(unit 1)
 				)
 			)
@@ -20395,7 +20417,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "deda55ec-c5b5-4fe8-b2fc-7b97777f0d6e")
-		(property "Reference" "#PWR0126"
+		(property "Reference" "#PWR0148"
 			(at 389.89 205.74 0)
 			(hide yes)
 			(show_name no)
@@ -20455,11 +20477,11 @@
 		(instances
 			(project "FHV_Edge-Device"
 				(path "/efec7ceb-b2c0-4f41-8d87-95c015c24e8d/4e88bd38-7d9f-43d6-86ad-a6b8fae615bd"
-					(reference "#PWR0126")
+					(reference "#PWR0148")
 					(unit 1)
 				)
 				(path "/efec7ceb-b2c0-4f41-8d87-95c015c24e8d/aa758285-b307-4533-8436-04aed6ccb353"
-					(reference "#PWR0162")
+					(reference "#PWR0196")
 					(unit 1)
 				)
 			)
@@ -20478,7 +20500,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "dfe9c898-38ff-4851-98fa-66183c2c1f71")
-		(property "Reference" "#PWR0119"
+		(property "Reference" "#PWR0141"
 			(at 290.83 113.03 0)
 			(hide yes)
 			(show_name no)
@@ -20538,11 +20560,11 @@
 		(instances
 			(project "FHV_Edge-Device"
 				(path "/efec7ceb-b2c0-4f41-8d87-95c015c24e8d/4e88bd38-7d9f-43d6-86ad-a6b8fae615bd"
-					(reference "#PWR0119")
+					(reference "#PWR0141")
 					(unit 1)
 				)
 				(path "/efec7ceb-b2c0-4f41-8d87-95c015c24e8d/aa758285-b307-4533-8436-04aed6ccb353"
-					(reference "#PWR0155")
+					(reference "#PWR0189")
 					(unit 1)
 				)
 			)
@@ -20560,7 +20582,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "e3090811-44ed-4fa9-acbe-39f58bf4be4e")
-		(property "Reference" "#PWR0123"
+		(property "Reference" "#PWR0145"
 			(at 349.25 78.74 0)
 			(hide yes)
 			(show_name no)
@@ -20620,11 +20642,11 @@
 		(instances
 			(project "FHV_Edge-Device"
 				(path "/efec7ceb-b2c0-4f41-8d87-95c015c24e8d/4e88bd38-7d9f-43d6-86ad-a6b8fae615bd"
-					(reference "#PWR0123")
+					(reference "#PWR0145")
 					(unit 1)
 				)
 				(path "/efec7ceb-b2c0-4f41-8d87-95c015c24e8d/aa758285-b307-4533-8436-04aed6ccb353"
-					(reference "#PWR0159")
+					(reference "#PWR0193")
 					(unit 1)
 				)
 			)
@@ -20643,7 +20665,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "e45b4eac-954c-4325-bc59-279c3c1f9e5b")
-		(property "Reference" "R84"
+		(property "Reference" "R87"
 			(at 297.18 52.07 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -20705,11 +20727,11 @@
 		(instances
 			(project "FHV_Edge-Device"
 				(path "/efec7ceb-b2c0-4f41-8d87-95c015c24e8d/4e88bd38-7d9f-43d6-86ad-a6b8fae615bd"
-					(reference "R84")
+					(reference "R87")
 					(unit 1)
 				)
 				(path "/efec7ceb-b2c0-4f41-8d87-95c015c24e8d/aa758285-b307-4533-8436-04aed6ccb353"
-					(reference "R112")
+					(reference "R117")
 					(unit 1)
 				)
 			)
@@ -20726,7 +20748,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "e4850612-4bd4-482c-bb8e-bac4e26a07f7")
-		(property "Reference" "#PWR0202"
+		(property "Reference" "#PWR0115"
 			(at 114.3 96.52 0)
 			(hide yes)
 			(show_name no)
@@ -20786,11 +20808,11 @@
 		(instances
 			(project "FHV_Edge-Device"
 				(path "/efec7ceb-b2c0-4f41-8d87-95c015c24e8d/4e88bd38-7d9f-43d6-86ad-a6b8fae615bd"
-					(reference "#PWR0202")
+					(reference "#PWR0115")
 					(unit 1)
 				)
 				(path "/efec7ceb-b2c0-4f41-8d87-95c015c24e8d/aa758285-b307-4533-8436-04aed6ccb353"
-					(reference "#PWR0204")
+					(reference "#PWR0163")
 					(unit 1)
 				)
 			)
@@ -21080,7 +21102,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "eb83abf3-38a9-4f5d-a2e7-fe2a605eaaa5")
-		(property "Reference" "R83"
+		(property "Reference" "R86"
 			(at 285.75 176.53 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -21142,11 +21164,11 @@
 		(instances
 			(project "FHV_Edge-Device"
 				(path "/efec7ceb-b2c0-4f41-8d87-95c015c24e8d/4e88bd38-7d9f-43d6-86ad-a6b8fae615bd"
-					(reference "R83")
+					(reference "R86")
 					(unit 1)
 				)
 				(path "/efec7ceb-b2c0-4f41-8d87-95c015c24e8d/aa758285-b307-4533-8436-04aed6ccb353"
-					(reference "R111")
+					(reference "R116")
 					(unit 1)
 				)
 			)
@@ -21165,7 +21187,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "ed67f632-fd7b-4f33-ba6e-43596d95bd99")
-		(property "Reference" "C49"
+		(property "Reference" "C51"
 			(at 157.48 191.7699 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -21229,11 +21251,11 @@
 		(instances
 			(project "FHV_Edge-Device"
 				(path "/efec7ceb-b2c0-4f41-8d87-95c015c24e8d/4e88bd38-7d9f-43d6-86ad-a6b8fae615bd"
-					(reference "C49")
+					(reference "C51")
 					(unit 1)
 				)
 				(path "/efec7ceb-b2c0-4f41-8d87-95c015c24e8d/aa758285-b307-4533-8436-04aed6ccb353"
-					(reference "C68")
+					(reference "C70")
 					(unit 1)
 				)
 			)
@@ -21456,7 +21478,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "f002cff4-c48d-4d06-9cea-d965944eee78")
-		(property "Reference" "R78"
+		(property "Reference" "R81"
 			(at 237.49 64.7699 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -21520,11 +21542,11 @@
 		(instances
 			(project "FHV_Edge-Device"
 				(path "/efec7ceb-b2c0-4f41-8d87-95c015c24e8d/4e88bd38-7d9f-43d6-86ad-a6b8fae615bd"
-					(reference "R78")
+					(reference "R81")
 					(unit 1)
 				)
 				(path "/efec7ceb-b2c0-4f41-8d87-95c015c24e8d/aa758285-b307-4533-8436-04aed6ccb353"
-					(reference "R106")
+					(reference "R111")
 					(unit 1)
 				)
 			)
@@ -21543,7 +21565,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "f0382b5e-4abc-4132-bfaf-1b59dcaa005f")
-		(property "Reference" "#PWR0108"
+		(property "Reference" "#PWR0130"
 			(at 152.4 156.21 0)
 			(hide yes)
 			(show_name no)
@@ -21603,11 +21625,11 @@
 		(instances
 			(project "FHV_Edge-Device"
 				(path "/efec7ceb-b2c0-4f41-8d87-95c015c24e8d/4e88bd38-7d9f-43d6-86ad-a6b8fae615bd"
-					(reference "#PWR0108")
+					(reference "#PWR0130")
 					(unit 1)
 				)
 				(path "/efec7ceb-b2c0-4f41-8d87-95c015c24e8d/aa758285-b307-4533-8436-04aed6ccb353"
-					(reference "#PWR0144")
+					(reference "#PWR0178")
 					(unit 1)
 				)
 			)
@@ -21626,7 +21648,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "f20dbeaf-7840-4785-9f2c-a39de59d68fb")
-		(property "Reference" "C58"
+		(property "Reference" "C60"
 			(at 311.15 165.1 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -21688,11 +21710,11 @@
 		(instances
 			(project "FHV_Edge-Device"
 				(path "/efec7ceb-b2c0-4f41-8d87-95c015c24e8d/4e88bd38-7d9f-43d6-86ad-a6b8fae615bd"
-					(reference "C58")
+					(reference "C60")
 					(unit 1)
 				)
 				(path "/efec7ceb-b2c0-4f41-8d87-95c015c24e8d/aa758285-b307-4533-8436-04aed6ccb353"
-					(reference "C77")
+					(reference "C79")
 					(unit 1)
 				)
 			)
@@ -21710,7 +21732,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "f39f6a0f-88a1-4976-a681-7c6a62a2143f")
-		(property "Reference" "C44"
+		(property "Reference" "C46"
 			(at 136.906 80.264 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -21774,11 +21796,11 @@
 		(instances
 			(project "FHV_Edge-Device"
 				(path "/efec7ceb-b2c0-4f41-8d87-95c015c24e8d/4e88bd38-7d9f-43d6-86ad-a6b8fae615bd"
-					(reference "C44")
+					(reference "C46")
 					(unit 1)
 				)
 				(path "/efec7ceb-b2c0-4f41-8d87-95c015c24e8d/aa758285-b307-4533-8436-04aed6ccb353"
-					(reference "C63")
+					(reference "C65")
 					(unit 1)
 				)
 			)
@@ -21796,7 +21818,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "fe26afb5-6919-4c12-a0f6-c81e4e2a01ea")
-		(property "Reference" "R71"
+		(property "Reference" "R74"
 			(at 137.16 122.174 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -21858,11 +21880,11 @@
 		(instances
 			(project "FHV_Edge-Device"
 				(path "/efec7ceb-b2c0-4f41-8d87-95c015c24e8d/4e88bd38-7d9f-43d6-86ad-a6b8fae615bd"
-					(reference "R71")
+					(reference "R74")
 					(unit 1)
 				)
 				(path "/efec7ceb-b2c0-4f41-8d87-95c015c24e8d/aa758285-b307-4533-8436-04aed6ccb353"
-					(reference "R99")
+					(reference "R104")
 					(unit 1)
 				)
 			)
@@ -21880,7 +21902,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "ffdeb60e-567d-47a0-8268-5a8f6fffa903")
-		(property "Reference" "R118"
+		(property "Reference" "R69"
 			(at 106.68 89.154 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -21942,11 +21964,11 @@
 		(instances
 			(project "FHV_Edge-Device"
 				(path "/efec7ceb-b2c0-4f41-8d87-95c015c24e8d/4e88bd38-7d9f-43d6-86ad-a6b8fae615bd"
-					(reference "R118")
+					(reference "R69")
 					(unit 1)
 				)
 				(path "/efec7ceb-b2c0-4f41-8d87-95c015c24e8d/aa758285-b307-4533-8436-04aed6ccb353"
-					(reference "R119")
+					(reference "R99")
 					(unit 1)
 				)
 			)

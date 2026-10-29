@@ -3471,7 +3471,7 @@
 	)
 	(text "NO PC Connection"
 		(exclude_from_sim no)
-		(at 131.826 58.166 0)
+		(at 128.016 58.166 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -3503,7 +3503,7 @@
 	)
 	(text "Supply externally or \nvia Usb-port of ESP\n\nPTC-Fuses for 5V pins \n(with optional shorting jumpers)"
 		(exclude_from_sim no)
-		(at 93.218 53.34 0)
+		(at 90.424 51.562 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -3523,7 +3523,7 @@
 	)
 	(text "USB-C 5V Power \nPower IN/OUT Connector\n"
 		(exclude_from_sim no)
-		(at 131.826 53.848 0)
+		(at 128.016 53.848 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -3664,7 +3664,7 @@
 		(uuid "27f15c97-58be-4c61-8f1e-68f262941e04")
 	)
 	(junction
-		(at 166.37 72.39)
+		(at 165.1 72.39)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "2ec781a6-31f4-4d88-8dd4-3b1034fe481d")
@@ -3784,7 +3784,7 @@
 		(uuid "9b4d3a7d-6663-4765-bb04-8c0f74e61978")
 	)
 	(junction
-		(at 148.59 72.39)
+		(at 144.78 72.39)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "ab270da9-3069-424f-b441-76903a294217")
@@ -4017,7 +4017,7 @@
 	)
 	(wire
 		(pts
-			(xy 151.13 63.5) (xy 148.59 63.5)
+			(xy 147.32 63.5) (xy 144.78 63.5)
 		)
 		(stroke
 			(width 0)
@@ -4087,7 +4087,7 @@
 	)
 	(wire
 		(pts
-			(xy 146.05 72.39) (xy 148.59 72.39)
+			(xy 142.24 72.39) (xy 144.78 72.39)
 		)
 		(stroke
 			(width 0)
@@ -4197,7 +4197,7 @@
 	)
 	(wire
 		(pts
-			(xy 148.59 72.39) (xy 152.4 72.39)
+			(xy 144.78 72.39) (xy 149.86 72.39)
 		)
 		(stroke
 			(width 0)
@@ -4217,7 +4217,7 @@
 	)
 	(wire
 		(pts
-			(xy 157.48 85.09) (xy 157.48 90.17)
+			(xy 153.67 85.09) (xy 153.67 90.17)
 		)
 		(stroke
 			(width 0)
@@ -4247,7 +4247,7 @@
 	)
 	(wire
 		(pts
-			(xy 148.59 97.79) (xy 148.59 100.33)
+			(xy 144.78 97.79) (xy 144.78 100.33)
 		)
 		(stroke
 			(width 0)
@@ -4377,7 +4377,7 @@
 	)
 	(wire
 		(pts
-			(xy 160.02 72.39) (xy 166.37 72.39)
+			(xy 157.48 72.39) (xy 170.18 72.39)
 		)
 		(stroke
 			(width 0)
@@ -4517,7 +4517,7 @@
 	)
 	(wire
 		(pts
-			(xy 148.59 87.63) (xy 148.59 90.17)
+			(xy 144.78 87.63) (xy 144.78 90.17)
 		)
 		(stroke
 			(width 0)
@@ -4547,7 +4547,7 @@
 	)
 	(wire
 		(pts
-			(xy 161.29 63.5) (xy 166.37 63.5)
+			(xy 157.48 63.5) (xy 165.1 63.5)
 		)
 		(stroke
 			(width 0)
@@ -4717,7 +4717,7 @@
 	)
 	(wire
 		(pts
-			(xy 123.19 97.79) (xy 123.19 100.33)
+			(xy 119.38 97.79) (xy 119.38 100.33)
 		)
 		(stroke
 			(width 0)
@@ -4897,7 +4897,7 @@
 	)
 	(wire
 		(pts
-			(xy 166.37 63.5) (xy 166.37 72.39)
+			(xy 165.1 63.5) (xy 165.1 72.39)
 		)
 		(stroke
 			(width 0)
@@ -4937,7 +4937,7 @@
 	)
 	(wire
 		(pts
-			(xy 148.59 63.5) (xy 148.59 72.39)
+			(xy 144.78 63.5) (xy 144.78 72.39)
 		)
 		(stroke
 			(width 0)
@@ -4997,16 +4997,6 @@
 	)
 	(wire
 		(pts
-			(xy 166.37 72.39) (xy 170.18 72.39)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "b1de15b3-5214-4f2a-9f8a-1ace358758fa")
-	)
-	(wire
-		(pts
 			(xy 346.71 233.68) (xy 346.71 236.22)
 		)
 		(stroke
@@ -5037,7 +5027,7 @@
 	)
 	(wire
 		(pts
-			(xy 146.05 87.63) (xy 148.59 87.63)
+			(xy 142.24 87.63) (xy 144.78 87.63)
 		)
 		(stroke
 			(width 0)
@@ -5137,7 +5127,7 @@
 	)
 	(wire
 		(pts
-			(xy 157.48 97.79) (xy 157.48 100.33)
+			(xy 153.67 97.79) (xy 153.67 100.33)
 		)
 		(stroke
 			(width 0)
@@ -5437,7 +5427,7 @@
 	)
 	(wire
 		(pts
-			(xy 130.81 97.79) (xy 130.81 100.33)
+			(xy 127 97.79) (xy 127 100.33)
 		)
 		(stroke
 			(width 0)
@@ -5497,7 +5487,7 @@
 	)
 	(wire
 		(pts
-			(xy 146.05 85.09) (xy 157.48 85.09)
+			(xy 142.24 85.09) (xy 153.67 85.09)
 		)
 		(stroke
 			(width 0)
@@ -5763,7 +5753,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "04136f9c-3105-4e54-af4d-2cec911c31a3")
-		(property "Reference" "D5"
+		(property "Reference" "D10"
 			(at 54.61 121.9199 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5827,7 +5817,7 @@
 		(instances
 			(project "FHV_Edge-Device"
 				(path "/efec7ceb-b2c0-4f41-8d87-95c015c24e8d/2c26d084-a29e-4f5b-a610-16d40307a106"
-					(reference "D5")
+					(reference "D10")
 					(unit 1)
 				)
 			)
@@ -5845,7 +5835,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "04b2c422-ad8d-41b7-afe0-f8dcfb9ee40c")
-		(property "Reference" "C7"
+		(property "Reference" "C9"
 			(at 227.33 77.4699 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5909,7 +5899,7 @@
 		(instances
 			(project "FHV_Edge-Device"
 				(path "/efec7ceb-b2c0-4f41-8d87-95c015c24e8d/2c26d084-a29e-4f5b-a610-16d40307a106"
-					(reference "C7")
+					(reference "C9")
 					(unit 1)
 				)
 			)
@@ -5926,7 +5916,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "06d0c6fd-9250-487a-8012-22c3aa64f49f")
-		(property "Reference" "JP8"
+		(property "Reference" "JP6"
 			(at 57.15 73.406 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5988,7 +5978,7 @@
 		(instances
 			(project "FHV_Edge-Device"
 				(path "/efec7ceb-b2c0-4f41-8d87-95c015c24e8d/2c26d084-a29e-4f5b-a610-16d40307a106"
-					(reference "JP8")
+					(reference "JP6")
 					(unit 1)
 				)
 			)
@@ -6006,7 +5996,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "09996272-073e-4817-9d21-9704e111faea")
-		(property "Reference" "#PWR027"
+		(property "Reference" "#PWR038"
 			(at 154.94 236.22 0)
 			(hide yes)
 			(show_name no)
@@ -6066,7 +6056,7 @@
 		(instances
 			(project "FHV_Edge-Device"
 				(path "/efec7ceb-b2c0-4f41-8d87-95c015c24e8d/2c26d084-a29e-4f5b-a610-16d40307a106"
-					(reference "#PWR027")
+					(reference "#PWR038")
 					(unit 1)
 				)
 			)
@@ -6074,7 +6064,7 @@
 	)
 	(symbol
 		(lib_id "Connector:USB_C_Receptacle_PowerOnly_24P")
-		(at 130.81 80.01 0)
+		(at 127 80.01 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -6084,7 +6074,7 @@
 		(dnp no)
 		(uuid "0abf0499-200a-4ad5-8203-7f5ca5a77cd7")
 		(property "Reference" "J11"
-			(at 131.064 61.214 0)
+			(at 127.254 61.214 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -6094,7 +6084,7 @@
 			)
 		)
 		(property "Value" "USB_C_Receptacle_PowerOnly_24P"
-			(at 131.064 64.516 0)
+			(at 127.254 64.516 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -6104,7 +6094,7 @@
 			)
 		)
 		(property "Footprint" "Connector_USB:USB_C_Receptacle_Molex_105450-0101"
-			(at 134.62 77.47 0)
+			(at 130.81 77.47 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6115,7 +6105,7 @@
 			)
 		)
 		(property "Datasheet" "https://www.usb.org/sites/default/files/documents/usb_type-c.zip"
-			(at 130.81 80.01 0)
+			(at 127 80.01 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6126,7 +6116,7 @@
 			)
 		)
 		(property "Description" "USB Power-Only 24P Type-C Receptacle connector"
-			(at 130.81 80.01 0)
+			(at 127 80.01 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6190,7 +6180,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "0b1a4a50-2485-4777-988e-591d5510dffc")
-		(property "Reference" "#PWR041"
+		(property "Reference" "#PWR049"
 			(at 364.49 74.93 0)
 			(hide yes)
 			(show_name no)
@@ -6250,7 +6240,7 @@
 		(instances
 			(project "FHV_Edge-Device"
 				(path "/efec7ceb-b2c0-4f41-8d87-95c015c24e8d/2c26d084-a29e-4f5b-a610-16d40307a106"
-					(reference "#PWR041")
+					(reference "#PWR049")
 					(unit 1)
 				)
 			)
@@ -6267,7 +6257,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "0ccc5991-2acc-44c7-a51b-d66d753995ac")
-		(property "Reference" "#PWR0165"
+		(property "Reference" "#PWR032"
 			(at 52.07 135.89 0)
 			(hide yes)
 			(show_name no)
@@ -6327,7 +6317,7 @@
 		(instances
 			(project "FHV_Edge-Device"
 				(path "/efec7ceb-b2c0-4f41-8d87-95c015c24e8d/2c26d084-a29e-4f5b-a610-16d40307a106"
-					(reference "#PWR0165")
+					(reference "#PWR032")
 					(unit 1)
 				)
 			)
@@ -6425,7 +6415,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "1056702e-d3c4-439a-87bc-c541cbeb0884")
-		(property "Reference" "#PWR039"
+		(property "Reference" "#PWR045"
 			(at 298.45 240.03 0)
 			(hide yes)
 			(show_name no)
@@ -6485,7 +6475,7 @@
 		(instances
 			(project "FHV_Edge-Device"
 				(path "/efec7ceb-b2c0-4f41-8d87-95c015c24e8d/2c26d084-a29e-4f5b-a610-16d40307a106"
-					(reference "#PWR039")
+					(reference "#PWR045")
 					(unit 1)
 				)
 			)
@@ -6580,7 +6570,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "1318a6da-1a22-43be-8ec3-12cef7afff4a")
-		(property "Reference" "C5"
+		(property "Reference" "C8"
 			(at 215.9 76.5809 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6644,7 +6634,7 @@
 		(instances
 			(project "FHV_Edge-Device"
 				(path "/efec7ceb-b2c0-4f41-8d87-95c015c24e8d/2c26d084-a29e-4f5b-a610-16d40307a106"
-					(reference "C5")
+					(reference "C8")
 					(unit 1)
 				)
 			)
@@ -6652,7 +6642,7 @@
 	)
 	(symbol
 		(lib_id "power:Earth")
-		(at 123.19 100.33 0)
+		(at 119.38 100.33 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -6662,8 +6652,8 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "18aa11e5-de28-4f87-98a2-30bf75eeb2bf")
-		(property "Reference" "#PWR024"
-			(at 123.19 106.68 0)
+		(property "Reference" "#PWR034"
+			(at 119.38 106.68 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6674,7 +6664,7 @@
 			)
 		)
 		(property "Value" "Earth"
-			(at 123.19 105.41 0)
+			(at 119.38 105.41 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -6684,7 +6674,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 123.19 100.33 0)
+			(at 119.38 100.33 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6695,7 +6685,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 123.19 100.33 0)
+			(at 119.38 100.33 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6706,7 +6696,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"Earth\""
-			(at 123.19 100.33 0)
+			(at 119.38 100.33 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6722,7 +6712,7 @@
 		(instances
 			(project "FHV_Edge-Device"
 				(path "/efec7ceb-b2c0-4f41-8d87-95c015c24e8d/2c26d084-a29e-4f5b-a610-16d40307a106"
-					(reference "#PWR024")
+					(reference "#PWR034")
 					(unit 1)
 				)
 			)
@@ -6739,7 +6729,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "18c1db6c-1283-4c48-bcaa-9913873afdc2")
-		(property "Reference" "#PWR026"
+		(property "Reference" "#PWR030"
 			(at 46.99 100.33 0)
 			(hide yes)
 			(show_name no)
@@ -6799,7 +6789,7 @@
 		(instances
 			(project "FHV_Edge-Device"
 				(path "/efec7ceb-b2c0-4f41-8d87-95c015c24e8d/2c26d084-a29e-4f5b-a610-16d40307a106"
-					(reference "#PWR026")
+					(reference "#PWR030")
 					(unit 1)
 				)
 			)
@@ -6817,7 +6807,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "1a538dc6-1fba-468f-bb20-852db17f2274")
-		(property "Reference" "C83"
+		(property "Reference" "C6"
 			(at 105.41 214.6299 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6881,7 +6871,7 @@
 		(instances
 			(project "FHV_Edge-Device"
 				(path "/efec7ceb-b2c0-4f41-8d87-95c015c24e8d/2c26d084-a29e-4f5b-a610-16d40307a106"
-					(reference "C83")
+					(reference "C6")
 					(unit 1)
 				)
 			)
@@ -6997,7 +6987,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "229d20f5-b3a2-4fdc-8864-fe2e880cd2e7")
-		(property "Reference" "R16"
+		(property "Reference" "R17"
 			(at 251.46 203.1999 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7061,7 +7051,7 @@
 		(instances
 			(project "FHV_Edge-Device"
 				(path "/efec7ceb-b2c0-4f41-8d87-95c015c24e8d/2c26d084-a29e-4f5b-a610-16d40307a106"
-					(reference "R16")
+					(reference "R17")
 					(unit 1)
 				)
 			)
@@ -7079,7 +7069,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "2788043c-58ad-4d8e-944a-c40da609fc88")
-		(property "Reference" "#PWR042"
+		(property "Reference" "#PWR050"
 			(at 364.49 91.44 0)
 			(hide yes)
 			(show_name no)
@@ -7139,7 +7129,7 @@
 		(instances
 			(project "FHV_Edge-Device"
 				(path "/efec7ceb-b2c0-4f41-8d87-95c015c24e8d/2c26d084-a29e-4f5b-a610-16d40307a106"
-					(reference "#PWR042")
+					(reference "#PWR050")
 					(unit 1)
 				)
 			)
@@ -7401,7 +7391,7 @@
 	)
 	(symbol
 		(lib_id "Jumper:Jumper_2_Open")
-		(at 156.21 63.5 0)
+		(at 152.4 63.5 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -7411,8 +7401,8 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "303c2dea-1002-4ffb-a1cf-cfe9794f2795")
-		(property "Reference" "JP9"
-			(at 156.21 57.15 0)
+		(property "Reference" "JP8"
+			(at 152.4 57.15 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -7422,7 +7412,7 @@
 			)
 		)
 		(property "Value" "Jumper_2_Open"
-			(at 156.21 59.69 0)
+			(at 152.4 59.69 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -7432,7 +7422,7 @@
 			)
 		)
 		(property "Footprint" "Connector_PinHeader_2.54mm:PinHeader_1x02_P2.54mm_Vertical"
-			(at 156.21 63.5 0)
+			(at 152.4 63.5 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7443,7 +7433,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 156.21 63.5 0)
+			(at 152.4 63.5 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7454,7 +7444,7 @@
 			)
 		)
 		(property "Description" "Jumper, 2-pole, open"
-			(at 156.21 63.5 0)
+			(at 152.4 63.5 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7473,7 +7463,7 @@
 		(instances
 			(project "FHV_Edge-Device"
 				(path "/efec7ceb-b2c0-4f41-8d87-95c015c24e8d/2c26d084-a29e-4f5b-a610-16d40307a106"
-					(reference "JP9")
+					(reference "JP8")
 					(unit 1)
 				)
 			)
@@ -7491,7 +7481,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "349830a6-c9aa-4eef-aec7-87daeb8ede76")
-		(property "Reference" "#PWR037"
+		(property "Reference" "#PWR042"
 			(at 248.92 237.49 0)
 			(hide yes)
 			(show_name no)
@@ -7551,7 +7541,7 @@
 		(instances
 			(project "FHV_Edge-Device"
 				(path "/efec7ceb-b2c0-4f41-8d87-95c015c24e8d/2c26d084-a29e-4f5b-a610-16d40307a106"
-					(reference "#PWR037")
+					(reference "#PWR042")
 					(unit 1)
 				)
 			)
@@ -7569,7 +7559,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "36912bc0-dd2f-4dd6-9e97-2c407304e4d6")
-		(property "Reference" "C11"
+		(property "Reference" "C13"
 			(at 340.36 223.5199 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7633,7 +7623,7 @@
 		(instances
 			(project "FHV_Edge-Device"
 				(path "/efec7ceb-b2c0-4f41-8d87-95c015c24e8d/2c26d084-a29e-4f5b-a610-16d40307a106"
-					(reference "C11")
+					(reference "C13")
 					(unit 1)
 				)
 			)
@@ -7651,7 +7641,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "3d1cca86-1207-4e15-94df-306140d4157d")
-		(property "Reference" "#PWR044"
+		(property "Reference" "#PWR048"
 			(at 346.71 242.57 0)
 			(hide yes)
 			(show_name no)
@@ -7711,7 +7701,7 @@
 		(instances
 			(project "FHV_Edge-Device"
 				(path "/efec7ceb-b2c0-4f41-8d87-95c015c24e8d/2c26d084-a29e-4f5b-a610-16d40307a106"
-					(reference "#PWR044")
+					(reference "#PWR048")
 					(unit 1)
 				)
 			)
@@ -7719,7 +7709,7 @@
 	)
 	(symbol
 		(lib_id "power:GND")
-		(at 157.48 100.33 0)
+		(at 153.67 100.33 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -7729,8 +7719,8 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "40c277c5-23e0-47e9-9c78-d95deed73d49")
-		(property "Reference" "#PWR030"
-			(at 157.48 106.68 0)
+		(property "Reference" "#PWR037"
+			(at 153.67 106.68 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7741,7 +7731,7 @@
 			)
 		)
 		(property "Value" "GND"
-			(at 157.48 105.41 0)
+			(at 153.67 105.41 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -7751,7 +7741,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 157.48 100.33 0)
+			(at 153.67 100.33 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7762,7 +7752,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 157.48 100.33 0)
+			(at 153.67 100.33 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7773,7 +7763,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
-			(at 157.48 100.33 0)
+			(at 153.67 100.33 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7789,7 +7779,7 @@
 		(instances
 			(project "FHV_Edge-Device"
 				(path "/efec7ceb-b2c0-4f41-8d87-95c015c24e8d/2c26d084-a29e-4f5b-a610-16d40307a106"
-					(reference "#PWR030")
+					(reference "#PWR037")
 					(unit 1)
 				)
 			)
@@ -7807,7 +7797,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "42598b17-0693-4606-b49e-90f61d19bb6a")
-		(property "Reference" "JP6"
+		(property "Reference" "JP9"
 			(at 308.61 95.25 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7869,7 +7859,7 @@
 		(instances
 			(project "FHV_Edge-Device"
 				(path "/efec7ceb-b2c0-4f41-8d87-95c015c24e8d/2c26d084-a29e-4f5b-a610-16d40307a106"
-					(reference "JP6")
+					(reference "JP9")
 					(unit 1)
 				)
 			)
@@ -7877,7 +7867,7 @@
 	)
 	(symbol
 		(lib_id "Device:Polyfuse")
-		(at 156.21 72.39 90)
+		(at 153.67 72.39 90)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -7887,7 +7877,7 @@
 		(dnp no)
 		(uuid "462e7afe-923d-4d41-ac64-1ce1cf8a1fd4")
 		(property "Reference" "TH3"
-			(at 156.718 67.564 90)
+			(at 154.178 67.056 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -7896,8 +7886,8 @@
 				)
 			)
 		)
-		(property "Value" "Thermistor_PTC"
-			(at 157.48 69.596 90)
+		(property "Value" "MF-MSMF075/24-2"
+			(at 154.94 69.596 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -7907,7 +7897,7 @@
 			)
 		)
 		(property "Footprint" "Fuse:Fuse_1812_4532Metric_Pad1.30x3.40mm_HandSolder"
-			(at 161.29 71.12 0)
+			(at 158.75 71.12 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7919,7 +7909,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 156.21 72.39 0)
+			(at 153.67 72.39 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7930,7 +7920,7 @@
 			)
 		)
 		(property "Description" "Resettable fuse, polymeric positive temperature coefficient"
-			(at 156.21 72.39 0)
+			(at 153.67 72.39 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7967,7 +7957,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "4b10f1d0-60f5-448f-a025-fd31d9f5a64f")
-		(property "Reference" "D3"
+		(property "Reference" "D12"
 			(at 308.61 83.82 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8029,7 +8019,7 @@
 		(instances
 			(project "FHV_Edge-Device"
 				(path "/efec7ceb-b2c0-4f41-8d87-95c015c24e8d/2c26d084-a29e-4f5b-a610-16d40307a106"
-					(reference "D3")
+					(reference "D12")
 					(unit 1)
 				)
 			)
@@ -8047,7 +8037,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "4d0290e9-b403-4e9d-94e8-dd2d5e39fd92")
-		(property "Reference" "#PWR040"
+		(property "Reference" "#PWR046"
 			(at 320.04 115.57 0)
 			(hide yes)
 			(show_name no)
@@ -8107,7 +8097,7 @@
 		(instances
 			(project "FHV_Edge-Device"
 				(path "/efec7ceb-b2c0-4f41-8d87-95c015c24e8d/2c26d084-a29e-4f5b-a610-16d40307a106"
-					(reference "#PWR040")
+					(reference "#PWR046")
 					(unit 1)
 				)
 			)
@@ -8125,7 +8115,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "5215644e-7c10-4d64-9ddb-b852a274d69f")
-		(property "Reference" "#PWR035"
+		(property "Reference" "#PWR043"
 			(at 257.81 92.71 0)
 			(hide yes)
 			(show_name no)
@@ -8185,7 +8175,7 @@
 		(instances
 			(project "FHV_Edge-Device"
 				(path "/efec7ceb-b2c0-4f41-8d87-95c015c24e8d/2c26d084-a29e-4f5b-a610-16d40307a106"
-					(reference "#PWR035")
+					(reference "#PWR043")
 					(unit 1)
 				)
 			)
@@ -8203,7 +8193,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "52a95b89-f83e-444b-b5f0-3621f987b073")
-		(property "Reference" "#PWR034"
+		(property "Reference" "#PWR041"
 			(at 241.3 92.71 0)
 			(hide yes)
 			(show_name no)
@@ -8263,7 +8253,7 @@
 		(instances
 			(project "FHV_Edge-Device"
 				(path "/efec7ceb-b2c0-4f41-8d87-95c015c24e8d/2c26d084-a29e-4f5b-a610-16d40307a106"
-					(reference "#PWR034")
+					(reference "#PWR041")
 					(unit 1)
 				)
 			)
@@ -8281,7 +8271,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "55865671-7563-4467-a205-e9672f5b9085")
-		(property "Reference" "R11"
+		(property "Reference" "R14"
 			(at 157.48 198.1199 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8345,7 +8335,7 @@
 		(instances
 			(project "FHV_Edge-Device"
 				(path "/efec7ceb-b2c0-4f41-8d87-95c015c24e8d/2c26d084-a29e-4f5b-a610-16d40307a106"
-					(reference "R11")
+					(reference "R14")
 					(unit 1)
 				)
 			)
@@ -8466,7 +8456,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "572d6c4a-cffc-4162-b19d-ee341f85dc1f")
-		(property "Reference" "#FLG03"
+		(property "Reference" "#FLG02"
 			(at 67.31 145.415 0)
 			(hide yes)
 			(show_name no)
@@ -8526,7 +8516,7 @@
 		(instances
 			(project "FHV_Edge-Device"
 				(path "/efec7ceb-b2c0-4f41-8d87-95c015c24e8d/2c26d084-a29e-4f5b-a610-16d40307a106"
-					(reference "#FLG03")
+					(reference "#FLG02")
 					(unit 1)
 				)
 			)
@@ -8544,7 +8534,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "573002c7-6d56-42c7-a9c1-e2ceca8b2e6b")
-		(property "Reference" "C3"
+		(property "Reference" "C4"
 			(at 80.01 214.6299 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8608,7 +8598,7 @@
 		(instances
 			(project "FHV_Edge-Device"
 				(path "/efec7ceb-b2c0-4f41-8d87-95c015c24e8d/2c26d084-a29e-4f5b-a610-16d40307a106"
-					(reference "C3")
+					(reference "C4")
 					(unit 1)
 				)
 			)
@@ -8626,7 +8616,7 @@
 		(dnp no)
 		(uuid "5a76f7cd-6fa1-4109-a978-8d7177365b46")
 		(property "Reference" "TH1"
-			(at 57.15 58.674 90)
+			(at 57.912 59.182 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -8635,8 +8625,8 @@
 				)
 			)
 		)
-		(property "Value" "Thermistor_PTC"
-			(at 58.928 60.198 90)
+		(property "Value" "MF-MSMF075/24-2"
+			(at 58.166 60.96 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -8706,7 +8696,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "5dda4165-8b9e-4cb7-9b8f-032c3aad66ab")
-		(property "Reference" "#PWR043"
+		(property "Reference" "#PWR047"
 			(at 346.71 217.17 0)
 			(hide yes)
 			(show_name no)
@@ -8766,7 +8756,7 @@
 		(instances
 			(project "FHV_Edge-Device"
 				(path "/efec7ceb-b2c0-4f41-8d87-95c015c24e8d/2c26d084-a29e-4f5b-a610-16d40307a106"
-					(reference "#PWR043")
+					(reference "#PWR047")
 					(unit 1)
 				)
 			)
@@ -8784,7 +8774,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "5edad5c4-fb5c-4566-bc3b-6676a0268a69")
-		(property "Reference" "C82"
+		(property "Reference" "C3"
 			(at 46.99 208.2799 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8848,7 +8838,7 @@
 		(instances
 			(project "FHV_Edge-Device"
 				(path "/efec7ceb-b2c0-4f41-8d87-95c015c24e8d/2c26d084-a29e-4f5b-a610-16d40307a106"
-					(reference "C82")
+					(reference "C3")
 					(unit 1)
 				)
 			)
@@ -8856,7 +8846,7 @@
 	)
 	(symbol
 		(lib_id "power:GND")
-		(at 148.59 100.33 0)
+		(at 144.78 100.33 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -8866,8 +8856,8 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "6850cdc5-50e4-4f1d-8e85-42d962d1a885")
-		(property "Reference" "#PWR028"
-			(at 148.59 106.68 0)
+		(property "Reference" "#PWR036"
+			(at 144.78 106.68 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8878,7 +8868,7 @@
 			)
 		)
 		(property "Value" "GND"
-			(at 148.59 105.41 0)
+			(at 144.78 105.41 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -8888,7 +8878,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 148.59 100.33 0)
+			(at 144.78 100.33 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8899,7 +8889,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 148.59 100.33 0)
+			(at 144.78 100.33 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8910,7 +8900,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
-			(at 148.59 100.33 0)
+			(at 144.78 100.33 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8926,7 +8916,7 @@
 		(instances
 			(project "FHV_Edge-Device"
 				(path "/efec7ceb-b2c0-4f41-8d87-95c015c24e8d/2c26d084-a29e-4f5b-a610-16d40307a106"
-					(reference "#PWR028")
+					(reference "#PWR036")
 					(unit 1)
 				)
 			)
@@ -9016,7 +9006,7 @@
 	)
 	(symbol
 		(lib_id "power:GND")
-		(at 130.81 100.33 0)
+		(at 127 100.33 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -9026,8 +9016,8 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "6b22252b-30b4-4c1f-8fac-2149e0a319a8")
-		(property "Reference" "#PWR025"
-			(at 130.81 106.68 0)
+		(property "Reference" "#PWR035"
+			(at 127 106.68 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9038,7 +9028,7 @@
 			)
 		)
 		(property "Value" "GND"
-			(at 130.81 105.41 0)
+			(at 127 105.41 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -9048,7 +9038,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 130.81 100.33 0)
+			(at 127 100.33 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9059,7 +9049,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 130.81 100.33 0)
+			(at 127 100.33 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9070,7 +9060,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
-			(at 130.81 100.33 0)
+			(at 127 100.33 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9086,7 +9076,7 @@
 		(instances
 			(project "FHV_Edge-Device"
 				(path "/efec7ceb-b2c0-4f41-8d87-95c015c24e8d/2c26d084-a29e-4f5b-a610-16d40307a106"
-					(reference "#PWR025")
+					(reference "#PWR035")
 					(unit 1)
 				)
 			)
@@ -9262,7 +9252,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "703a8b79-dce8-4d76-9c27-5fdcbc0d396d")
-		(property "Reference" "R12"
+		(property "Reference" "R15"
 			(at 157.48 210.8199 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9326,7 +9316,7 @@
 		(instances
 			(project "FHV_Edge-Device"
 				(path "/efec7ceb-b2c0-4f41-8d87-95c015c24e8d/2c26d084-a29e-4f5b-a610-16d40307a106"
-					(reference "R12")
+					(reference "R15")
 					(unit 1)
 				)
 			)
@@ -9344,7 +9334,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "712febf9-22a5-407c-b46d-d8e831eb89ec")
-		(property "Reference" "C12"
+		(property "Reference" "C14"
 			(at 368.3 75.3109 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9355,7 +9345,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "1µ"
+		(property "Value" "10µ"
 			(at 368.3 77.8509 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9408,7 +9398,7 @@
 		(instances
 			(project "FHV_Edge-Device"
 				(path "/efec7ceb-b2c0-4f41-8d87-95c015c24e8d/2c26d084-a29e-4f5b-a610-16d40307a106"
-					(reference "C12")
+					(reference "C14")
 					(unit 1)
 				)
 			)
@@ -9426,7 +9416,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "7820139f-069c-4bb3-b2af-ba50fdd4f070")
-		(property "Reference" "#PWR038"
+		(property "Reference" "#PWR044"
 			(at 295.91 114.3 0)
 			(hide yes)
 			(show_name no)
@@ -9486,7 +9476,7 @@
 		(instances
 			(project "FHV_Edge-Device"
 				(path "/efec7ceb-b2c0-4f41-8d87-95c015c24e8d/2c26d084-a29e-4f5b-a610-16d40307a106"
-					(reference "#PWR038")
+					(reference "#PWR044")
 					(unit 1)
 				)
 			)
@@ -9504,7 +9494,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "7b3e5e09-37f8-47dd-a26a-45f9ea9780a1")
-		(property "Reference" "#PWR032"
+		(property "Reference" "#PWR040"
 			(at 212.09 92.71 0)
 			(hide yes)
 			(show_name no)
@@ -9564,7 +9554,7 @@
 		(instances
 			(project "FHV_Edge-Device"
 				(path "/efec7ceb-b2c0-4f41-8d87-95c015c24e8d/2c26d084-a29e-4f5b-a610-16d40307a106"
-					(reference "#PWR032")
+					(reference "#PWR040")
 					(unit 1)
 				)
 			)
@@ -9572,7 +9562,7 @@
 	)
 	(symbol
 		(lib_id "Device:R")
-		(at 157.48 93.98 0)
+		(at 153.67 93.98 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -9582,8 +9572,8 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "7e0756ec-23a3-4dee-a854-be2cb29406a8")
-		(property "Reference" "R14"
-			(at 160.02 92.7099 0)
+		(property "Reference" "R13"
+			(at 156.21 92.7099 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -9594,7 +9584,7 @@
 			)
 		)
 		(property "Value" "5.1k"
-			(at 160.02 95.2499 0)
+			(at 156.21 95.2499 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -9605,7 +9595,7 @@
 			)
 		)
 		(property "Footprint" "Resistor_SMD:R_0603_1608Metric_Pad0.98x0.95mm_HandSolder"
-			(at 155.702 93.98 90)
+			(at 151.892 93.98 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9616,7 +9606,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 157.48 93.98 0)
+			(at 153.67 93.98 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9627,7 +9617,7 @@
 			)
 		)
 		(property "Description" "Resistor"
-			(at 157.48 93.98 0)
+			(at 153.67 93.98 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9646,7 +9636,7 @@
 		(instances
 			(project "FHV_Edge-Device"
 				(path "/efec7ceb-b2c0-4f41-8d87-95c015c24e8d/2c26d084-a29e-4f5b-a610-16d40307a106"
-					(reference "R14")
+					(reference "R13")
 					(unit 1)
 				)
 			)
@@ -9742,7 +9732,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "7f364532-559e-47d6-8072-871d9e1fb902")
-		(property "Reference" "TP7"
+		(property "Reference" "TP9"
 			(at 196.088 62.23 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9803,7 +9793,7 @@
 		(instances
 			(project "FHV_Edge-Device"
 				(path "/efec7ceb-b2c0-4f41-8d87-95c015c24e8d/2c26d084-a29e-4f5b-a610-16d40307a106"
-					(reference "TP7")
+					(reference "TP9")
 					(unit 1)
 				)
 			)
@@ -9821,7 +9811,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "80c63a28-7acc-4a7d-b025-224cb0a0093e")
-		(property "Reference" "C4"
+		(property "Reference" "C5"
 			(at 93.98 214.6299 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9885,7 +9875,7 @@
 		(instances
 			(project "FHV_Edge-Device"
 				(path "/efec7ceb-b2c0-4f41-8d87-95c015c24e8d/2c26d084-a29e-4f5b-a610-16d40307a106"
-					(reference "C4")
+					(reference "C5")
 					(unit 1)
 				)
 			)
@@ -9893,7 +9883,7 @@
 	)
 	(symbol
 		(lib_id "Device:R")
-		(at 148.59 93.98 0)
+		(at 144.78 93.98 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -9903,8 +9893,8 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "8fccf285-9d82-4321-96bb-befbbb753852")
-		(property "Reference" "R13"
-			(at 151.13 92.7099 0)
+		(property "Reference" "R12"
+			(at 147.32 92.7099 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -9915,7 +9905,7 @@
 			)
 		)
 		(property "Value" "5.1k"
-			(at 151.13 95.2499 0)
+			(at 147.32 95.2499 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -9926,7 +9916,7 @@
 			)
 		)
 		(property "Footprint" "Resistor_SMD:R_0603_1608Metric_Pad0.98x0.95mm_HandSolder"
-			(at 146.812 93.98 90)
+			(at 143.002 93.98 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9937,7 +9927,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 148.59 93.98 0)
+			(at 144.78 93.98 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9948,7 +9938,7 @@
 			)
 		)
 		(property "Description" "Resistor"
-			(at 148.59 93.98 0)
+			(at 144.78 93.98 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9967,7 +9957,7 @@
 		(instances
 			(project "FHV_Edge-Device"
 				(path "/efec7ceb-b2c0-4f41-8d87-95c015c24e8d/2c26d084-a29e-4f5b-a610-16d40307a106"
-					(reference "R13")
+					(reference "R12")
 					(unit 1)
 				)
 			)
@@ -10082,7 +10072,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "95509730-9312-4cf0-a717-bdef138af072")
-		(property "Reference" "#FLG01"
+		(property "Reference" "#FLG04"
 			(at 212.09 65.405 0)
 			(hide yes)
 			(show_name no)
@@ -10142,7 +10132,7 @@
 		(instances
 			(project "FHV_Edge-Device"
 				(path "/efec7ceb-b2c0-4f41-8d87-95c015c24e8d/2c26d084-a29e-4f5b-a610-16d40307a106"
-					(reference "#FLG01")
+					(reference "#FLG04")
 					(unit 1)
 				)
 			)
@@ -10160,7 +10150,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "a343014e-bcab-4a47-afcd-ce6e1ab6c231")
-		(property "Reference" "D4"
+		(property "Reference" "D11"
 			(at 199.39 77.4699 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10224,7 +10214,7 @@
 		(instances
 			(project "FHV_Edge-Device"
 				(path "/efec7ceb-b2c0-4f41-8d87-95c015c24e8d/2c26d084-a29e-4f5b-a610-16d40307a106"
-					(reference "D4")
+					(reference "D11")
 					(unit 1)
 				)
 			)
@@ -10321,7 +10311,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "aecb63be-1a6c-4345-9ae3-7ab86b95b946")
-		(property "Reference" "#PWR017"
+		(property "Reference" "#PWR027"
 			(at 31.75 195.58 0)
 			(hide yes)
 			(show_name no)
@@ -10381,7 +10371,7 @@
 		(instances
 			(project "FHV_Edge-Device"
 				(path "/efec7ceb-b2c0-4f41-8d87-95c015c24e8d/2c26d084-a29e-4f5b-a610-16d40307a106"
-					(reference "#PWR017")
+					(reference "#PWR027")
 					(unit 1)
 				)
 			)
@@ -10399,7 +10389,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "b09f4d39-2b6e-41bb-b1a1-b51d7f15d498")
-		(property "Reference" "TP6"
+		(property "Reference" "TP7"
 			(at 78.74 199.8979 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10460,7 +10450,7 @@
 		(instances
 			(project "FHV_Edge-Device"
 				(path "/efec7ceb-b2c0-4f41-8d87-95c015c24e8d/2c26d084-a29e-4f5b-a610-16d40307a106"
-					(reference "TP6")
+					(reference "TP7")
 					(unit 1)
 				)
 			)
@@ -10477,7 +10467,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "b27f3f8e-6745-4ef8-9a74-e0d95a4f33ec")
-		(property "Reference" "#PWR019"
+		(property "Reference" "#PWR033"
 			(at 67.31 162.56 0)
 			(hide yes)
 			(show_name no)
@@ -10537,7 +10527,7 @@
 		(instances
 			(project "FHV_Edge-Device"
 				(path "/efec7ceb-b2c0-4f41-8d87-95c015c24e8d/2c26d084-a29e-4f5b-a610-16d40307a106"
-					(reference "#PWR019")
+					(reference "#PWR033")
 					(unit 1)
 				)
 			)
@@ -10795,7 +10785,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "be09cfbc-d285-4bf4-a529-efe2000e0294")
-		(property "Reference" "C13"
+		(property "Reference" "C15"
 			(at 379.73 76.1999 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10859,7 +10849,7 @@
 		(instances
 			(project "FHV_Edge-Device"
 				(path "/efec7ceb-b2c0-4f41-8d87-95c015c24e8d/2c26d084-a29e-4f5b-a610-16d40307a106"
-					(reference "C13")
+					(reference "C15")
 					(unit 1)
 				)
 			)
@@ -10875,7 +10865,6 @@
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp no)
-		(fields_autoplaced yes)
 		(uuid "c1673a24-aa79-4423-a01b-107b028476dd")
 		(property "Reference" "TH2"
 			(at 57.15 81.28 90)
@@ -10887,8 +10876,8 @@
 				)
 			)
 		)
-		(property "Value" "Thermistor_PTC"
-			(at 57.15 83.82 90)
+		(property "Value" "MF-MSMF075/24-2"
+			(at 57.15 84.582 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -11037,7 +11026,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "cad82f20-8c35-48ee-a568-ff141c747be2")
-		(property "Reference" "C6"
+		(property "Reference" "C7"
 			(at 204.47 217.1699 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11101,7 +11090,7 @@
 		(instances
 			(project "FHV_Edge-Device"
 				(path "/efec7ceb-b2c0-4f41-8d87-95c015c24e8d/2c26d084-a29e-4f5b-a610-16d40307a106"
-					(reference "C6")
+					(reference "C7")
 					(unit 1)
 				)
 			)
@@ -11219,7 +11208,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "cc86da11-f569-40eb-9013-49d98f1c01df")
-		(property "Reference" "C8"
+		(property "Reference" "C10"
 			(at 261.62 75.3109 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11283,7 +11272,7 @@
 		(instances
 			(project "FHV_Edge-Device"
 				(path "/efec7ceb-b2c0-4f41-8d87-95c015c24e8d/2c26d084-a29e-4f5b-a610-16d40307a106"
-					(reference "C8")
+					(reference "C10")
 					(unit 1)
 				)
 			)
@@ -11379,7 +11368,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "dab78387-06fa-4be5-988b-92475d1f55a9")
-		(property "Reference" "#FLG04"
+		(property "Reference" "#FLG03"
 			(at 186.69 79.375 0)
 			(hide yes)
 			(show_name no)
@@ -11439,7 +11428,7 @@
 		(instances
 			(project "FHV_Edge-Device"
 				(path "/efec7ceb-b2c0-4f41-8d87-95c015c24e8d/2c26d084-a29e-4f5b-a610-16d40307a106"
-					(reference "#FLG04")
+					(reference "#FLG03")
 					(unit 1)
 				)
 			)
@@ -11457,7 +11446,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "df34803d-ced5-48fc-b826-69fb6e15e229")
-		(property "Reference" "R18"
+		(property "Reference" "R20"
 			(at 308.61 60.96 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11519,7 +11508,7 @@
 		(instances
 			(project "FHV_Edge-Device"
 				(path "/efec7ceb-b2c0-4f41-8d87-95c015c24e8d/2c26d084-a29e-4f5b-a610-16d40307a106"
-					(reference "R18")
+					(reference "R20")
 					(unit 1)
 				)
 			)
@@ -11537,7 +11526,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "e129664d-0244-4b11-adac-8df525e971d9")
-		(property "Reference" "#PWR020"
+		(property "Reference" "#PWR031"
 			(at 52.07 119.38 0)
 			(hide yes)
 			(show_name no)
@@ -11597,7 +11586,7 @@
 		(instances
 			(project "FHV_Edge-Device"
 				(path "/efec7ceb-b2c0-4f41-8d87-95c015c24e8d/2c26d084-a29e-4f5b-a610-16d40307a106"
-					(reference "#PWR020")
+					(reference "#PWR031")
 					(unit 1)
 				)
 			)
@@ -11615,7 +11604,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "e261688a-a9c5-43c5-9939-a47063e2b6f2")
-		(property "Reference" "TP9"
+		(property "Reference" "TP8"
 			(at 167.64 217.6779 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11676,7 +11665,7 @@
 		(instances
 			(project "FHV_Edge-Device"
 				(path "/efec7ceb-b2c0-4f41-8d87-95c015c24e8d/2c26d084-a29e-4f5b-a610-16d40307a106"
-					(reference "TP9")
+					(reference "TP8")
 					(unit 1)
 				)
 			)
@@ -11694,7 +11683,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "ea884b95-460a-4fb1-8624-5760409b8449")
-		(property "Reference" "C9"
+		(property "Reference" "C12"
 			(at 308.61 71.12 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11756,7 +11745,7 @@
 		(instances
 			(project "FHV_Edge-Device"
 				(path "/efec7ceb-b2c0-4f41-8d87-95c015c24e8d/2c26d084-a29e-4f5b-a610-16d40307a106"
-					(reference "C9")
+					(reference "C12")
 					(unit 1)
 				)
 			)
@@ -11774,7 +11763,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "eae5b5b2-231a-461f-9da8-a117046f6588")
-		(property "Reference" "#PWR018"
+		(property "Reference" "#PWR028"
 			(at 31.75 233.68 0)
 			(hide yes)
 			(show_name no)
@@ -11834,7 +11823,7 @@
 		(instances
 			(project "FHV_Edge-Device"
 				(path "/efec7ceb-b2c0-4f41-8d87-95c015c24e8d/2c26d084-a29e-4f5b-a610-16d40307a106"
-					(reference "#PWR018")
+					(reference "#PWR028")
 					(unit 1)
 				)
 			)
@@ -11852,7 +11841,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "ed576618-8b97-4843-bb9e-ba79bff67bb7")
-		(property "Reference" "R15"
+		(property "Reference" "R16"
 			(at 191.77 201.93 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11914,7 +11903,7 @@
 		(instances
 			(project "FHV_Edge-Device"
 				(path "/efec7ceb-b2c0-4f41-8d87-95c015c24e8d/2c26d084-a29e-4f5b-a610-16d40307a106"
-					(reference "R15")
+					(reference "R16")
 					(unit 1)
 				)
 			)
@@ -12014,7 +12003,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "f2e51ab0-f5a7-4648-9e58-db7379819f15")
-		(property "Reference" "R17"
+		(property "Reference" "R18"
 			(at 251.46 215.8999 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -12078,7 +12067,7 @@
 		(instances
 			(project "FHV_Edge-Device"
 				(path "/efec7ceb-b2c0-4f41-8d87-95c015c24e8d/2c26d084-a29e-4f5b-a610-16d40307a106"
-					(reference "R17")
+					(reference "R18")
 					(unit 1)
 				)
 			)
@@ -12096,7 +12085,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "f43e04ca-b5e4-4aad-8cbe-adc0e9e39e2a")
-		(property "Reference" "#PWR033"
+		(property "Reference" "#PWR039"
 			(at 200.66 236.22 0)
 			(hide yes)
 			(show_name no)
@@ -12156,7 +12145,7 @@
 		(instances
 			(project "FHV_Edge-Device"
 				(path "/efec7ceb-b2c0-4f41-8d87-95c015c24e8d/2c26d084-a29e-4f5b-a610-16d40307a106"
-					(reference "#PWR033")
+					(reference "#PWR039")
 					(unit 1)
 				)
 			)
@@ -12174,7 +12163,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "fae299a7-360f-4d2e-bda4-dddeaf11adb0")
-		(property "Reference" "C10"
+		(property "Reference" "C11"
 			(at 302.26 223.5199 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -12238,7 +12227,7 @@
 		(instances
 			(project "FHV_Edge-Device"
 				(path "/efec7ceb-b2c0-4f41-8d87-95c015c24e8d/2c26d084-a29e-4f5b-a610-16d40307a106"
-					(reference "C10")
+					(reference "C11")
 					(unit 1)
 				)
 			)
