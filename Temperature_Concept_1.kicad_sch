@@ -9260,7 +9260,7 @@
 	)
 	(symbol
 		(lib_id "Connector:Screw_Terminal_01x03")
-		(at 67.31 104.14 0)
+		(at 67.31 104.14 90)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -9271,25 +9271,25 @@
 		(fields_autoplaced yes)
 		(uuid "9628302f-8998-4996-997d-8c945ebeaaf4")
 		(property "Reference" "J13"
-			(at 69.85 102.8699 0)
+			(at 72.39 102.8699 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(justify left)
+				(justify right)
 			)
 		)
 		(property "Value" "Screw_Terminal_01x03"
-			(at 69.85 105.4099 0)
+			(at 72.39 105.4099 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(justify left)
+				(justify right)
 			)
 		)
 		(property "Footprint" "TerminalBlock_Phoenix:TerminalBlock_Phoenix_MKDS-1,5-3-5.08_1x03_P5.08mm_Horizontal"
