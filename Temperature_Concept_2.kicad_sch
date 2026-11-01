@@ -7490,18 +7490,6 @@
 		(uuid "473cb275-ddd6-4a39-ab2c-ef9d6bb86474")
 	)
 	(junction
-		(at 271.78 182.88)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "4752fce6-d36d-4e41-8461-d3e3064d608c")
-	)
-	(junction
-		(at 306.07 182.88)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "48fb57dc-6155-488e-ad0b-ba8e411421e3")
-	)
-	(junction
 		(at 101.6 187.96)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -7586,10 +7574,10 @@
 		(uuid "9f4037c5-a38d-468c-aa57-853b5cc07ba5")
 	)
 	(junction
-		(at 246.38 60.96)
+		(at 271.78 182.88)
 		(diameter 0)
 		(color 0 0 0 0)
-		(uuid "a62e00e1-540c-4acc-bd7f-760e770cf992")
+		(uuid "a533c69b-9e65-49d3-9794-8fa67a1061f1")
 	)
 	(junction
 		(at 289.56 58.42)
@@ -7604,6 +7592,12 @@
 		(uuid "b0bf184c-80ab-4cb0-a87c-1fe874ba6b83")
 	)
 	(junction
+		(at 306.07 182.88)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "b4cfb808-aa10-4aed-abe6-7f7f816ddfbf")
+	)
+	(junction
 		(at 95.25 68.58)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -7614,6 +7608,12 @@
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "bbc3809f-a7aa-427f-a142-f6417842e38a")
+	)
+	(junction
+		(at 250.19 185.42)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "c0364a27-f2d3-471b-8a1e-f19a00d1d2f6")
 	)
 	(junction
 		(at 391.16 175.26)
@@ -7740,12 +7740,6 @@
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "f3e9e5aa-7c90-44d5-859e-963919f621b8")
-	)
-	(junction
-		(at 250.19 185.42)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "f3f2002a-9a3f-459f-ae4d-5989b31e39e1")
 	)
 	(junction
 		(at 95.25 63.5)
@@ -7911,6 +7905,16 @@
 	)
 	(wire
 		(pts
+			(xy 269.24 182.88) (xy 271.78 182.88)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "1079fb28-a7f9-4591-99bd-631842bdbb85")
+	)
+	(wire
+		(pts
 			(xy 379.73 182.88) (xy 379.73 175.26)
 		)
 		(stroke
@@ -8048,6 +8052,16 @@
 			(type default)
 		)
 		(uuid "2550445b-0f0f-4715-a3a9-4da4c2d71edc")
+	)
+	(wire
+		(pts
+			(xy 334.01 185.42) (xy 336.55 185.42)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "25bb2a9f-a04d-41ab-b8bf-96716e098357")
 	)
 	(wire
 		(pts
@@ -8321,16 +8335,6 @@
 	)
 	(wire
 		(pts
-			(xy 250.19 185.42) (xy 252.73 185.42)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "44d2f624-042f-41bf-aa3d-92bcab9b13d7")
-	)
-	(wire
-		(pts
 			(xy 223.52 196.85) (xy 223.52 200.66)
 		)
 		(stroke
@@ -8408,16 +8412,6 @@
 			(type default)
 		)
 		(uuid "51f5df47-5b36-485b-875c-c63c57c34ef7")
-	)
-	(wire
-		(pts
-			(xy 317.5 187.96) (xy 318.77 187.96)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "5370fd27-49f9-455a-b284-4e5431286951")
 	)
 	(wire
 		(pts
@@ -8608,16 +8602,6 @@
 			(type default)
 		)
 		(uuid "64f826a5-2377-4d6b-b543-ffc5ddb90312")
-	)
-	(wire
-		(pts
-			(xy 334.01 185.42) (xy 336.55 185.42)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "673ed491-0998-49a7-9baa-8c4b2e9f3066")
 	)
 	(wire
 		(pts
@@ -8951,26 +8935,6 @@
 	)
 	(wire
 		(pts
-			(xy 267.97 182.88) (xy 271.78 182.88)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "8fc32071-dc73-46a8-bcf9-47f3fda81b93")
-	)
-	(wire
-		(pts
-			(xy 306.07 182.88) (xy 318.77 182.88)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "92067609-7d65-4633-9c71-1105ec9c1e20")
-	)
-	(wire
-		(pts
 			(xy 215.9 55.88) (xy 247.65 55.88)
 		)
 		(stroke
@@ -9148,6 +9112,26 @@
 			(type default)
 		)
 		(uuid "a243a0b4-a200-4f86-8aa7-99f441fd5894")
+	)
+	(wire
+		(pts
+			(xy 317.5 187.96) (xy 318.77 187.96)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "a3133b47-c0b3-4532-bb1a-2a3709d4354c")
+	)
+	(wire
+		(pts
+			(xy 306.07 182.88) (xy 318.77 182.88)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "a542bbe6-0a0c-4e29-a941-376254e1fb17")
 	)
 	(wire
 		(pts
@@ -9781,13 +9765,13 @@
 	)
 	(wire
 		(pts
-			(xy 223.52 180.34) (xy 252.73 180.34)
+			(xy 250.19 185.42) (xy 254 185.42)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "d7f97a6b-4b69-46aa-8d2e-65ab0bdb8f58")
+		(uuid "d79e6ed3-9340-448e-9d89-6dda654d7bfb")
 	)
 	(wire
 		(pts
@@ -10118,6 +10102,16 @@
 			(type default)
 		)
 		(uuid "f384ee74-2a15-447d-92f0-ec32b7a9519c")
+	)
+	(wire
+		(pts
+			(xy 223.52 180.34) (xy 254 180.34)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "f4bd980d-1e77-4471-8701-35bf7584893a")
 	)
 	(wire
 		(pts
@@ -11280,7 +11274,7 @@
 	)
 	(symbol
 		(lib_id "Amplifier_Operational:OPA2333xxD")
-		(at 326.39 185.42 0)
+		(at 261.62 182.88 0)
 		(unit 2)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -11291,7 +11285,7 @@
 		(fields_autoplaced yes)
 		(uuid "17368d69-1f8f-4736-b3c3-731a6486aea2")
 		(property "Reference" "U15"
-			(at 326.39 175.26 0)
+			(at 261.62 172.72 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -11301,7 +11295,7 @@
 			)
 		)
 		(property "Value" "OPA2333xxD"
-			(at 326.39 177.8 0)
+			(at 261.62 175.26 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -11311,7 +11305,7 @@
 			)
 		)
 		(property "Footprint" "Package_SO:SOIC-8_3.9x4.9mm_P1.27mm"
-			(at 326.39 185.42 0)
+			(at 261.62 182.88 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11322,7 +11316,7 @@
 			)
 		)
 		(property "Datasheet" "http://www.ti.com/lit/ds/symlink/opa333.pdf"
-			(at 326.39 185.42 0)
+			(at 261.62 182.88 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11333,7 +11327,7 @@
 			)
 		)
 		(property "Description" "Dual 1.8V, microPower, CMOS Operational Amplifiers, Zero-Drift Series, SOIC-8"
-			(at 326.39 185.42 0)
+			(at 261.62 182.88 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -19605,7 +19599,7 @@
 	)
 	(symbol
 		(lib_id "Amplifier_Operational:OPA2333xxD")
-		(at 260.35 182.88 0)
+		(at 326.39 185.42 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -19616,7 +19610,7 @@
 		(fields_autoplaced yes)
 		(uuid "d1f7f0a6-18fd-496c-bf12-54877c81a43e")
 		(property "Reference" "U15"
-			(at 260.35 172.72 0)
+			(at 326.39 175.26 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -19626,7 +19620,7 @@
 			)
 		)
 		(property "Value" "OPA2333xxD"
-			(at 260.35 175.26 0)
+			(at 326.39 177.8 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -19636,7 +19630,7 @@
 			)
 		)
 		(property "Footprint" "Package_SO:SOIC-8_3.9x4.9mm_P1.27mm"
-			(at 260.35 182.88 0)
+			(at 326.39 185.42 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -19647,7 +19641,7 @@
 			)
 		)
 		(property "Datasheet" "http://www.ti.com/lit/ds/symlink/opa333.pdf"
-			(at 260.35 182.88 0)
+			(at 326.39 185.42 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -19658,7 +19652,7 @@
 			)
 		)
 		(property "Description" "Dual 1.8V, microPower, CMOS Operational Amplifiers, Zero-Drift Series, SOIC-8"
-			(at 260.35 182.88 0)
+			(at 326.39 185.42 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
