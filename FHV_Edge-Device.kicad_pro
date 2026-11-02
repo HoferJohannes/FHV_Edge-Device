@@ -50,7 +50,7 @@
         "silk_text_thickness": 0.1,
         "silk_text_upright": false,
         "zones": {
-          "border_display_style": 0,
+          "border_display_style": 2,
           "border_hatch_pitch": 0.5,
           "corner_radius": 0.0,
           "corner_smoothing": 0,
@@ -60,7 +60,7 @@
           "hatch_smoothing_level": 0,
           "hatch_smoothing_value": 0.1,
           "hatch_thickness": 1.0,
-          "min_clearance": 0.0,
+          "min_clearance": 0.5,
           "min_island_area": 10.0,
           "min_thickness": 0.25,
           "pad_connection": 1,
@@ -76,7 +76,36 @@
           "width": 0.0
         }
       ],
-      "drc_exclusions": [],
+      "drc_exclusions": [
+        [
+          "clearance|37676454|42679372|c6605e41-fcaf-4da1-a1d6-9b00b32346d0|f8e28b4b-b75f-4ca6-a390-22c987c20b1a",
+          "On connector, exception allowed"
+        ],
+        [
+          "clearance|37676454|51319372|5798c243-58a3-4a47-b6bd-9907ae8d4cfc|4873875f-0ca0-4e2b-94c8-9e9841bdc338",
+          "On connector, exception allowed"
+        ],
+        [
+          "silk_edge_clearance|129460120|16000000|3d9f486d-8948-48f8-9083-0df0505f006d|c0f6de51-74a5-4e16-8a55-64fa9d74e3d3",
+          "intended, Wifi antenna over the pcb edge"
+        ],
+        [
+          "silk_edge_clearance|147443320|16000000|3d9f486d-8948-48f8-9083-0df0505f006d|da8b3a0c-e285-4cd0-8a9c-d68bfa167a69",
+          "Intended, Wifi antenna over the pcb edge"
+        ],
+        [
+          "silk_overlap|32594821|75670549|02d8ecbb-3e93-45e8-88b4-572ecf151837|813d34c8-867e-401a-966a-974e152a9523",
+          "required placement"
+        ],
+        [
+          "silk_overlap|32597500|89107216|1843bf85-e821-4cc1-ad1a-0ec2248b13c8|3a679559-067c-4345-8025-3994e3572a43",
+          "required placement"
+        ],
+        [
+          "silk_overlap|32770000|117910644|1f6580d9-0265-4514-a23d-4cbcfaf757d5|55cfdfff-aa71-4254-891c-98e31fcb4e88",
+          "required placement"
+        ]
+      ],
       "meta": {
         "version": 2
       },
@@ -178,7 +207,6 @@
         {
           "td_allow_use_two_tracks": true,
           "td_curve_segcount": 0,
-          "td_enabled": false,
           "td_height_ratio": 1.0,
           "td_length_ratio": 0.5,
           "td_maxheight": 2.0,
@@ -190,7 +218,6 @@
         {
           "td_allow_use_two_tracks": true,
           "td_curve_segcount": 0,
-          "td_enabled": false,
           "td_height_ratio": 1.0,
           "td_length_ratio": 0.5,
           "td_maxheight": 2.0,
@@ -202,7 +229,6 @@
         {
           "td_allow_use_two_tracks": true,
           "td_curve_segcount": 0,
-          "td_enabled": false,
           "td_height_ratio": 1.0,
           "td_length_ratio": 0.5,
           "td_maxheight": 2.0,
@@ -544,15 +570,15 @@
     "meta": {
       "version": 5
     },
-    "net_colors": {},
-    "netclass_assignments": {},
+    "net_colors": null,
+    "netclass_assignments": null,
     "netclass_patterns": []
   },
   "pcbnew": {
     "last_paths": {
       "idf": "",
       "netlist": "",
-      "plot": "",
+      "plot": "C:/Users/hofer/Downloads/Edge_Device/",
       "specctra_dsn": "",
       "step": "",
       "vrml": ""
@@ -689,7 +715,7 @@
         "uuid": "efec7ceb-b2c0-4f41-8d87-95c015c24e8d"
       }
     ],
-    "used_designators": "#FLG1,#FLG3-4,#PWR1-164,#PWR172-173,#PWR180-205,C1-86,D1-4,D11,D15-27,H1,J1-29,JP1-7,Q1-4,R1-119,TH1-2,TP1-52,U1-23",
+    "used_designators": "R1-119,#FLG1,#FLG3-4,J1-29,#PWR1-164,#PWR172-173,#PWR180-205,D1-4,D11,D15-27,C1-86,H1,JP1-7,Q1-4,TH1-2,TP1-52,U1-23",
     "variants": []
   },
   "sheets": [
