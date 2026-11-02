@@ -84541,6 +84541,26 @@
 		(layer "F.SilkS")
 		(uuid "a2c26f65-4f49-4413-97ad-7a9edd692647")
 	)
+	(gr_line
+		(start 112.522 55.88)
+		(end 114.046 57.404)
+		(stroke
+			(width 0.1)
+			(type default)
+		)
+		(layer "F.SilkS")
+		(uuid "942b2f23-d733-4cd7-bc93-fb2e267d02a3")
+	)
+	(gr_line
+		(start 114.046 57.404)
+		(end 112.268 58.928)
+		(stroke
+			(width 0.1)
+			(type default)
+		)
+		(layer "F.SilkS")
+		(uuid "7352299f-b4d3-4737-9b6d-ca0f0b9ad85f")
+	)
 	(gr_rect
 		(start 31 16)
 		(end 271 164)
@@ -84816,6 +84836,19 @@
 		(at 111.506 145.288 0)
 		(layer "F.SilkS")
 		(uuid "6da15d20-eb07-4b50-9b4e-7445aac81e9f")
+		(effects
+			(font
+				(size 0.8 0.8)
+				(thickness 0.1875)
+				(bold yes)
+			)
+			(justify left bottom)
+		)
+	)
+	(gr_text "native usb"
+		(at 114.046 57.912 0)
+		(layer "F.SilkS")
+		(uuid "caa866aa-e169-43b9-bb37-5a31b3b1999d")
 		(effects
 			(font
 				(size 0.8 0.8)
@@ -85668,6 +85701,28 @@
 				(bold yes)
 			)
 			(justify left bottom)
+		)
+	)
+	(gr_text "only place \nfor I2C"
+		(at 67.056 79.502 0)
+		(layer "F.SilkS")
+		(uuid "b333d527-d393-407a-ba3e-fa4abaa82de2")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(gr_text "only place \nfor I2C"
+		(at 70.866 73.406 0)
+		(layer "F.SilkS")
+		(uuid "090fbad1-c212-4398-a4ab-0700a9abd487")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
 		)
 	)
 	(gr_text "POWER ONLY !!!\nNO PC-Connection\n5V-Supply INOUT"
@@ -102191,6 +102246,38 @@
 		(uuid "eddbb28a-50cc-4fd1-bdd0-bbad98c77d22")
 	)
 	(segment
+		(start 89.796 116.2075)
+		(end 89.161 115.5725)
+		(width 0.25)
+		(layer "F.Cu")
+		(net "Net-(U14B--)")
+		(uuid "1c9d008e-058f-4be9-a6a2-e7103052b004")
+	)
+	(segment
+		(start 89.161 115.5725)
+		(end 88.145 115.5725)
+		(width 0.25)
+		(layer "F.Cu")
+		(net "Net-(U14B--)")
+		(uuid "2ae4c739-3aaa-444f-a891-fc32dff4487a")
+	)
+	(segment
+		(start 88.145 117.5575)
+		(end 88.145 115.5725)
+		(width 0.25)
+		(layer "F.Cu")
+		(net "Net-(U14B--)")
+		(uuid "66f91d79-2261-4283-aa93-7d42d9dbdf32")
+	)
+	(segment
+		(start 92.02 116.2075)
+		(end 89.796 116.2075)
+		(width 0.25)
+		(layer "F.Cu")
+		(net "Net-(U14B--)")
+		(uuid "dd022816-667a-466a-8391-2c2aaf849f24")
+	)
+	(segment
 		(start 135.89 148.336)
 		(end 139.446 148.336)
 		(width 0.25)
@@ -102773,38 +102860,6 @@
 		(layer "B.Cu")
 		(net "/SCK_SCL_Accel")
 		(uuid "4e13782f-bb1c-4a6a-8712-83ce8cc3f8a8")
-	)
-	(segment
-		(start 89.796 116.2075)
-		(end 89.161 115.5725)
-		(width 0.25)
-		(layer "F.Cu")
-		(net "Net-(U14B--)")
-		(uuid "1c9d008e-058f-4be9-a6a2-e7103052b004")
-	)
-	(segment
-		(start 89.161 115.5725)
-		(end 88.145 115.5725)
-		(width 0.25)
-		(layer "F.Cu")
-		(net "Net-(U14B--)")
-		(uuid "2ae4c739-3aaa-444f-a891-fc32dff4487a")
-	)
-	(segment
-		(start 88.145 117.5575)
-		(end 88.145 115.5725)
-		(width 0.25)
-		(layer "F.Cu")
-		(net "Net-(U14B--)")
-		(uuid "66f91d79-2261-4283-aa93-7d42d9dbdf32")
-	)
-	(segment
-		(start 92.02 116.2075)
-		(end 89.796 116.2075)
-		(width 0.25)
-		(layer "F.Cu")
-		(net "Net-(U14B--)")
-		(uuid "dd022816-667a-466a-8391-2c2aaf849f24")
 	)
 	(segment
 		(start 243.4325 66.9025)
