@@ -2,4 +2,5 @@
 	(version 7)
 	(lib (name "FHV_Edge-Device") (type "KiCad") (uri "${KIPRJMOD}/lib") (options "") (descr ""))
 	(lib (name "AD8237ARMZ") (type "KiCad") (uri "${KIPRJMOD}/lib/AD8237ARMZ.kicad_sym") (options "") (descr ""))
+	(lib (name "INA122UA-2K5") (type "KiCad") (uri "${KIPRJMOD}/lib") (options "") (descr "") (disabled) (hidden))
 )
