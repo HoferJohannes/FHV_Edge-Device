@@ -6631,7 +6631,7 @@
 	)
 	(text "Revision 02:\nChanged Instrumentational Amplifier from AD8237ARMZ\nto LTC2053 (including surrounding circuit) "
 		(exclude_from_sim no)
-		(at 218.948 259.588 0)
+		(at 218.694 259.842 0)
 		(effects
 			(font
 				(size 1.778 1.778)
