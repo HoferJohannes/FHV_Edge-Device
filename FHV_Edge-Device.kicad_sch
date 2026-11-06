@@ -7,7 +7,7 @@
 	(title_block
 		(title "FHV - Edge Device Project")
 		(date "2026-10-28")
-		(rev "01")
+		(rev "02")
 		(comment 1 "Approved by Patrick Fiedler")
 		(comment 2 "Micro Controller Connection, GPIO Breakout")
 		(comment 3 "Accelerometer Connection")
@@ -3903,6 +3903,17 @@
 		)
 		(uuid "3a7e88fe-aeea-4e31-9dc0-54fc4b581d3c")
 	)
+	(text "Revision 02:\nChanged +5V_ESP to INOUT\nAdded the +5V_External Connection \nfrom supply to concept 2"
+		(exclude_from_sim no)
+		(at 357.632 26.162 0)
+		(effects
+			(font
+				(size 1.778 1.778)
+			)
+			(justify left)
+		)
+		(uuid "4c957108-bcd0-4104-8d87-c1ed428a343b")
+	)
 	(text "max load 200mA on external 3V3 Connection"
 		(exclude_from_sim no)
 		(at 87.63 224.282 0)
@@ -4915,6 +4926,16 @@
 	)
 	(wire
 		(pts
+			(xy 232.41 74.93) (xy 246.38 74.93)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "54fc7a27-afe0-46a5-aa46-f00a53f2d1ef")
+	)
+	(wire
+		(pts
 			(xy 105.41 257.81) (xy 124.46 257.81)
 		)
 		(stroke
@@ -5325,16 +5346,6 @@
 	)
 	(wire
 		(pts
-			(xy 232.41 72.39) (xy 246.38 72.39)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "8c8c67a8-b309-4f15-8738-a75f037d99d8")
-	)
-	(wire
-		(pts
 			(xy 57.15 118.11) (xy 67.31 118.11)
 		)
 		(stroke
@@ -5495,6 +5506,16 @@
 	)
 	(wire
 		(pts
+			(xy 232.41 129.54) (xy 246.38 129.54)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "aa4e78ab-0963-480e-9904-d5dacb841ea5")
+	)
+	(wire
+		(pts
 			(xy 193.04 219.71) (xy 193.04 220.98)
 		)
 		(stroke
@@ -5542,6 +5563,16 @@
 			(type default)
 		)
 		(uuid "b3417718-951d-495a-a3c2-7046a7c5577c")
+	)
+	(wire
+		(pts
+			(xy 232.41 69.85) (xy 246.38 69.85)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "b4cee23c-d078-46f6-b67f-89a3734f3604")
 	)
 	(wire
 		(pts
@@ -5675,16 +5706,6 @@
 	)
 	(wire
 		(pts
-			(xy 232.41 127) (xy 246.38 127)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "c8df6d52-0ca2-4ae9-86e3-44755f94adb3")
-	)
-	(wire
-		(pts
 			(xy 181.61 199.39) (xy 181.61 198.12)
 		)
 		(stroke
@@ -5755,6 +5776,16 @@
 	)
 	(wire
 		(pts
+			(xy 232.41 124.46) (xy 246.38 124.46)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "d1f7e893-0139-4ac6-b2bd-59dede20430f")
+	)
+	(wire
+		(pts
 			(xy 162.56 224.79) (xy 172.72 224.79)
 		)
 		(stroke
@@ -5782,6 +5813,16 @@
 			(type default)
 		)
 		(uuid "d41b4ac9-7d53-4623-8198-a01ed37ece95")
+	)
+	(wire
+		(pts
+			(xy 57.15 66.04) (xy 60.96 66.04)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "d7ced027-63cf-46ff-8346-4d566ab2a3e2")
 	)
 	(wire
 		(pts
@@ -6263,6 +6304,16 @@
 		)
 		(uuid "3e855a2a-8001-4bef-b56e-62c0432ab4a1")
 	)
+	(label "+5V_EXT"
+		(at 60.96 66.04 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "41d68f72-9667-44c1-89fc-25385478383c")
+	)
 	(label "+0V2-REF"
 		(at 232.41 104.14 0)
 		(effects
@@ -6324,7 +6375,7 @@
 		(uuid "53157aeb-7e25-4dbe-af3f-cf177a800eaa")
 	)
 	(label "+1V25-REF"
-		(at 232.41 127 0)
+		(at 232.41 124.46 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -6524,7 +6575,7 @@
 		(uuid "853ce4b0-4aee-4734-9906-d9abd031b8fb")
 	)
 	(label "+1V25-REF"
-		(at 232.41 72.39 0)
+		(at 232.41 69.85 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -6542,6 +6593,16 @@
 			(justify left bottom)
 		)
 		(uuid "8ae5d883-7160-45da-ac70-f9eb63c55596")
+	)
+	(label "+5V_EXT"
+		(at 232.41 74.93 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "8de1b2ce-90cc-4057-a348-8bbf8bd43377")
 	)
 	(label "MISO_SDO_Accel"
 		(at 257.81 222.25 0)
@@ -6622,6 +6683,16 @@
 			(justify left bottom)
 		)
 		(uuid "aa6965fc-5e0e-4dce-a892-6c3ff2dda8b2")
+	)
+	(label "+5V_EXT"
+		(at 232.41 129.54 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "aac76bf0-2cd4-4747-a8be-005af0efc2b4")
 	)
 	(label "GPIO_17"
 		(at 35.56 245.11 0)
@@ -12717,7 +12788,7 @@
 				(justify right)
 			)
 		)
-		(pin "5V_ESP" output
+		(pin "+5V_ESP" bidirectional
 			(at 57.15 68.58 0)
 			(uuid "845ff068-e4dc-4012-9efc-abaf1f618763")
 			(effects
@@ -12750,6 +12821,16 @@
 		(pin "+2V5-REF" output
 			(at 57.15 60.96 0)
 			(uuid "4a924f4a-cb6b-46fe-97a0-44cda7274c23")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "+5V_EXT" output
+			(at 57.15 66.04 0)
+			(uuid "a200faae-41fa-4bea-bfc4-508b18403189")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -12803,8 +12884,8 @@
 				(justify left top)
 			)
 		)
-		(pin "+1V25-REF" output
-			(at 246.38 72.39 180)
+		(pin "+1V25-REF" input
+			(at 246.38 69.85 180)
 			(uuid "d2571abf-b2ca-4aeb-80fa-313de4f390b0")
 			(effects
 				(font
@@ -12831,6 +12912,16 @@
 					(size 1.27 1.27)
 				)
 				(justify right)
+			)
+		)
+		(pin "+5V_EXT" input
+			(at 246.38 74.93 180)
+			(uuid "5888f910-e89c-4792-9836-bed4712d707b")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
 			)
 		)
 		(instances
@@ -12965,8 +13056,8 @@
 				(justify left top)
 			)
 		)
-		(pin "+1V25-REF" output
-			(at 246.38 127 180)
+		(pin "+1V25-REF" input
+			(at 246.38 124.46 180)
 			(uuid "721918e2-1848-4af8-8cd9-adedc5a6b44b")
 			(effects
 				(font
@@ -12993,6 +13084,16 @@
 					(size 1.27 1.27)
 				)
 				(justify right)
+			)
+		)
+		(pin "+5V_EXT" input
+			(at 246.38 129.54 180)
+			(uuid "f187da28-4146-49bf-946c-078722f290ab")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
 			)
 		)
 		(instances

@@ -7,7 +7,7 @@
 	(title_block
 		(title "Supply Connections and Reference Voltage Creation")
 		(date "2026-10-28")
-		(rev "01")
+		(rev "02")
 		(comment 1 "Approved by Patrick Fiedler")
 		(comment 2 "Supply Voltage Connectors , Reference Voltage Creation")
 		(comment 3 "Earthing Connection, 5V protection circuit")
@@ -3581,6 +3581,17 @@
 		)
 		(uuid "b1463c96-b524-429e-b750-f659c82ed393")
 	)
+	(text "Revision 02:\nChanged +5V_ESP to INOUT\nChanged +5V NEZ to +5V_External\nAdded Hierarachical PIN for +5V_External\n"
+		(exclude_from_sim no)
+		(at 345.186 24.892 0)
+		(effects
+			(font
+				(size 1.778 1.778)
+			)
+			(justify left)
+		)
+		(uuid "bd88027f-4fcc-468d-a5c5-953d60a1e2e9")
+	)
 	(text "Calibration low (0.2V)\n2.5 V · 1k / 12.5k = 0.200 V, buffered"
 		(exclude_from_sim no)
 		(at 185.674 179.324 0)
@@ -5317,6 +5328,16 @@
 	)
 	(wire
 		(pts
+			(xy 184.15 91.44) (xy 194.31 91.44)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "d5d1e111-81e2-4934-b43f-2fec5c4222dc")
+	)
+	(wire
+		(pts
 			(xy 298.45 213.36) (xy 304.8 213.36)
 		)
 		(stroke
@@ -5605,7 +5626,7 @@
 		)
 		(uuid "ff18e300-bc4a-4d4b-ad98-8edbc9fcf547")
 	)
-	(label "+5V"
+	(label "+5V_EXT"
 		(at 184.15 72.39 0)
 		(effects
 			(font
@@ -5615,7 +5636,7 @@
 		)
 		(uuid "021da1a4-3174-4beb-b64e-5913feb05fda")
 	)
-	(label "+5V"
+	(label "+5V_EXT"
 		(at 170.18 72.39 0)
 		(effects
 			(font
@@ -5625,7 +5646,7 @@
 		)
 		(uuid "0d54d5d2-c358-415d-9345-46fb77791ee0")
 	)
-	(label "+5V"
+	(label "+5V_EXT"
 		(at 73.66 63.5 0)
 		(effects
 			(font
@@ -5634,6 +5655,16 @@
 			(justify left bottom)
 		)
 		(uuid "384e4d8d-8790-48b5-bce6-02c8064a255e")
+	)
+	(label "+5V_EXT"
+		(at 184.15 91.44 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "51b15a01-38fc-4de0-bfa9-40b5e48bb09c")
 	)
 	(label "+2V5-REF"
 		(at 144.78 191.77 0)
@@ -5665,7 +5696,7 @@
 		)
 		(uuid "bea8b80f-da79-4e41-a497-fe2218da3bec")
 	)
-	(label "+5V"
+	(label "+5V_EXT"
 		(at 73.66 87.63 0)
 		(effects
 			(font
@@ -5719,6 +5750,17 @@
 		)
 		(uuid "7f34b037-a9b6-4db8-894a-cad721721a56")
 	)
+	(hierarchical_label "+5V_EXT"
+		(shape output)
+		(at 194.31 91.44 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "c5a17d76-6c49-466e-8444-bd81d7f9286b")
+	)
 	(hierarchical_label "+1V25V-REF"
 		(shape output)
 		(at 280.67 224.79 0)
@@ -5730,8 +5772,8 @@
 		)
 		(uuid "ca38eec0-3e81-4e3a-b710-c9fee1382a44")
 	)
-	(hierarchical_label "5V_ESP"
-		(shape output)
+	(hierarchical_label "+5V_ESP"
+		(shape bidirectional)
 		(at 261.62 72.39 0)
 		(effects
 			(font
